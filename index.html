@@ -1,0 +1,1759 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>[hidden]{display:none!important}body{margin:0}</style></head><body><title>Rhetorik Rumble</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Kanit:ital,wght@1,500&family=Monoton&display=swap">
+<style>
+/* Layout: Kampfplakat im 80er-Neon-Look: zwei Ecken (links/rechts), dazwischen die Frage; Turnierbaum als Spalten pro Runde.
+   Memphis-Muster, harte Schatten, schräge Schrift, Regenbogenverlauf wie verspiegelte Sportbrillengläser. */
+:root {
+  --bg: #f2edff; --surface: #ffffff; --surface-2: #f7f3ff;
+  --ink: #1a1033; --muted: #5a4b7d; --line: #d8cff0; --edge: #1a1033; --shadow-c: #1a1033;
+  --pink: #ff2e88; --cyan: #00c7d9; --yellow: #ffd400; --orange: #ff7a00; --purple: #7b2cff; --green: #00c853;
+  --p1: #d6106f; --p1-soft: #ffe0ef; --p2: #00739f; --p2-soft: #d6f5fb; --p3: #b84a00; --p3-soft: #ffe7d3;
+  --ok: #008a45; --ok-soft: #d3f7e2; --bad: #d81b3c; --bad-soft: #ffe0e5;
+  --gold: #a87f00; --gold-soft: #fff3b0;
+  --on: #ffffff; --on-neon: #1a1033;
+  --hdr: #1a1033; --hdr-ink: #f6f0ff;
+  --name-shadow: 4px 4px 0 #1a1033;
+  --q-shadow: 8px 8px 0 #00c7d9;
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' opacity='.28'%3E%3Cpath d='M18 46q10-16 20 0t20 0t20 0t20 0' stroke='%23ff2e88'/%3E%3Cpath d='M168 24l22 36h-44z' stroke='%2300b8cc'/%3E%3Cpath d='M36 182l12-12l12 12l12-12l12 12' stroke='%237b2cff'/%3E%3Ccircle cx='186' cy='168' r='12' stroke='%23ffb800'/%3E%3Cpath d='M118 118l14 6' stroke='%23ff2e88'/%3E%3C/g%3E%3Cg fill='%231a1033' opacity='.16'%3E%3Ccircle cx='96' cy='96' r='3'/%3E%3Ccircle cx='108' cy='104' r='3'/%3E%3Ccircle cx='120' cy='96' r='3'/%3E%3Ccircle cx='224' cy='224' r='3'/%3E%3Ccircle cx='12' cy='120' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  --lens: linear-gradient(90deg, #ff2e88, #ff7a00 22%, #ffd400 42%, #00c853 60%, #00c7d9 78%, #7b2cff);
+  --f-display: "Bungee", "Arial Black", Impact, sans-serif;
+  --f-neon: "Monoton", "Bungee", "Arial Black", sans-serif;
+  --f-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-quote: "Kanit", "Trebuchet MS", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120a26; --surface: #1c1238; --surface-2: #251848;
+    --ink: #f6f0ff; --muted: #b6a8dc; --line: #3b2b6b; --edge: #8f7ae0; --shadow-c: #05020d;
+    --pink: #ff3d97; --cyan: #2ee9ff; --yellow: #ffe14d; --orange: #ff8c2e; --purple: #a77bff; --green: #3dff9a;
+    --p1: #ff4fa3; --p1-soft: #3d1430; --p2: #2ee6ff; --p2-soft: #0c2f3d; --p3: #ffb02e; --p3-soft: #3d2a0c;
+    --ok: #3dff9a; --ok-soft: #0f3324; --bad: #ff5a6a; --bad-soft: #3d1220;
+    --gold: #ffe14d; --gold-soft: #3a300c;
+    --on: #120a26; --on-neon: #1a1033;
+    --hdr: #07030f; --hdr-ink: #f6f0ff;
+    --name-shadow: 0 0 22px currentColor;
+    --q-shadow: 8px 8px 0 #ff3d97;
+    --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' opacity='.22'%3E%3Cpath d='M18 46q10-16 20 0t20 0t20 0t20 0' stroke='%23ff3d97'/%3E%3Cpath d='M168 24l22 36h-44z' stroke='%232ee9ff'/%3E%3Cpath d='M36 182l12-12l12 12l12-12l12 12' stroke='%23a77bff'/%3E%3Ccircle cx='186' cy='168' r='12' stroke='%23ffe14d'/%3E%3Cpath d='M118 118l14 6' stroke='%23ff3d97'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.14'%3E%3Ccircle cx='96' cy='96' r='3'/%3E%3Ccircle cx='108' cy='104' r='3'/%3E%3Ccircle cx='120' cy='96' r='3'/%3E%3Ccircle cx='224' cy='224' r='3'/%3E%3Ccircle cx='12' cy='120' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #120a26; --surface: #1c1238; --surface-2: #251848;
+  --ink: #f6f0ff; --muted: #b6a8dc; --line: #3b2b6b; --edge: #8f7ae0; --shadow-c: #05020d;
+  --pink: #ff3d97; --cyan: #2ee9ff; --yellow: #ffe14d; --orange: #ff8c2e; --purple: #a77bff; --green: #3dff9a;
+  --p1: #ff4fa3; --p1-soft: #3d1430; --p2: #2ee6ff; --p2-soft: #0c2f3d; --p3: #ffb02e; --p3-soft: #3d2a0c;
+  --ok: #3dff9a; --ok-soft: #0f3324; --bad: #ff5a6a; --bad-soft: #3d1220;
+  --gold: #ffe14d; --gold-soft: #3a300c;
+  --on: #120a26; --on-neon: #1a1033;
+  --hdr: #07030f; --hdr-ink: #f6f0ff;
+  --name-shadow: 0 0 22px currentColor;
+  --q-shadow: 8px 8px 0 #ff3d97;
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' opacity='.22'%3E%3Cpath d='M18 46q10-16 20 0t20 0t20 0t20 0' stroke='%23ff3d97'/%3E%3Cpath d='M168 24l22 36h-44z' stroke='%232ee9ff'/%3E%3Cpath d='M36 182l12-12l12 12l12-12l12 12' stroke='%23a77bff'/%3E%3Ccircle cx='186' cy='168' r='12' stroke='%23ffe14d'/%3E%3Cpath d='M118 118l14 6' stroke='%23ff3d97'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.14'%3E%3Ccircle cx='96' cy='96' r='3'/%3E%3Ccircle cx='108' cy='104' r='3'/%3E%3Ccircle cx='120' cy='96' r='3'/%3E%3Ccircle cx='224' cy='224' r='3'/%3E%3Ccircle cx='12' cy='120' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--bg) var(--pattern); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.45; }
+*, *::before, *::after { box-sizing: border-box; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; font-weight: 400; }
+kbd { font-family: var(--f-body); font-size: .72em; border: 1px solid currentColor; border-radius: 3px; padding: 0 .35em; opacity: .7; margin-left: 4px; vertical-align: middle; }
+
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1440px; margin: 0 auto; }
+
+/* Kopfzeile mit Skianzug-Streifen */
+.top { background: var(--hdr); color: var(--hdr-ink); position: relative; }
+.top::after { content: ""; display: block; height: 8px; background: linear-gradient(90deg, var(--pink) 0 25%, var(--orange) 25% 50%, var(--yellow) 50% 75%, var(--cyan) 75%); }
+.top .wrap { display: flex; align-items: center; gap: 10px 20px; flex-wrap: wrap; padding-block: 10px; }
+.brand { display: flex; align-items: baseline; gap: 10px; line-height: 1; white-space: nowrap; }
+.brand .neon { font-family: var(--f-neon); font-size: 30px; color: #ff4fa3; text-shadow: 0 0 6px #ff2e88, 0 0 18px #ff2e88; letter-spacing: .04em; }
+.brand .duell { font-family: var(--f-display); font-size: 26px; color: #ffe14d; transform: skewX(-12deg); display: inline-block; text-shadow: 3px 3px 0 #00c7d9; }
+.status { color: #c9bdf0; font-size: 15px; flex: 1 1 auto; min-width: 0; }
+.tools { display: flex; gap: 6px; flex-wrap: wrap; }
+.tbtn { border: 2px solid #6b58b8; background: transparent; color: var(--hdr-ink); border-radius: 4px; padding: 5px 12px; font-size: 14px; font-weight: 700; }
+.tbtn:hover { border-color: #ffe14d; color: #ffe14d; }
+
+main { padding-block: 22px 44px; }
+.btn { border: 3px solid var(--edge); border-radius: 6px; background: var(--yellow); color: var(--on-neon); padding: 10px 20px; font-family: var(--f-display); font-size: 17px; letter-spacing: .02em; box-shadow: 4px 4px 0 var(--shadow-c); transition: transform .08s, box-shadow .08s; }
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--shadow-c); }
+.btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--shadow-c); }
+.btn:disabled { opacity: .4; cursor: not-allowed; transform: none; box-shadow: 4px 4px 0 var(--shadow-c); }
+.btn.big { font-size: 20px; padding: 14px 26px; }
+.btn.hot { background: var(--pink); color: #ffffff; }
+.btn.ghost { background: var(--surface); color: var(--ink); }
+.linkbtn { background: none; border: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; padding: 4px 2px; font-size: 14px; }
+.linkbtn:hover { color: var(--ink); }
+
+/* ---------- Setup ---------- */
+.setup-grid { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 28px; align-items: start; }
+@media (max-width: 880px) { .setup-grid { grid-template-columns: minmax(0, 1fr); } }
+.step { display: grid; gap: 12px; }
+.step-h { display: flex; align-items: center; gap: 12px; }
+.step-h .n { font-family: var(--f-display); font-size: 26px; line-height: 1; color: var(--on-neon); background: var(--cyan); border: 3px solid var(--edge); padding: 4px 12px; transform: skewX(-10deg); box-shadow: 3px 3px 0 var(--shadow-c); }
+.step:nth-of-type(2) .step-h:nth-of-type(1) .n { background: var(--pink); color: #fff; }
+.step-h h2 { font-family: var(--f-display); font-size: 30px; line-height: 1; letter-spacing: .02em; }
+.panel { background: var(--surface); border: 3px solid var(--edge); border-radius: 6px; padding: 16px; box-shadow: 6px 6px 0 var(--shadow-c); }
+textarea#namen { width: 100%; min-height: 340px; resize: vertical; border: 2px solid var(--line); border-radius: 4px; background: var(--surface-2); color: var(--ink); font: 16px/1.5 var(--f-body); padding: 10px 12px; }
+.note { font-size: 14px; color: var(--muted); }
+.calc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.calc div { border: 2px solid var(--edge); border-radius: 4px; padding: 8px 10px; background: var(--p1-soft); }
+.calc div:nth-child(2) { background: var(--p2-soft); }
+.calc div:nth-child(3) { background: var(--gold-soft); }
+.calc b { display: block; font-family: var(--f-display); font-weight: 400; font-size: 32px; line-height: 1; font-variant-numeric: tabular-nums; }
+.calc span { font-size: 13px; color: var(--muted); }
+.plan { display: grid; gap: 4px; }
+.plan-r { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; padding: 4px 8px; border-left: 4px solid var(--cyan); background: var(--surface-2); }
+.plan-r:nth-child(4n+2) { border-color: var(--pink); }
+.plan-r:nth-child(4n+3) { border-color: var(--yellow); }
+.plan-r:nth-child(4n+4) { border-color: var(--purple); }
+.plan-r span { color: var(--muted); text-align: right; }
+.rowflex { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+.presets { display: flex; gap: 10px; flex-wrap: wrap; }
+.preset { border: 3px solid var(--edge); background: var(--surface); border-radius: 4px; padding: 6px 14px; text-align: left; line-height: 1.2; font-family: var(--f-display); font-size: 16px; }
+.preset small { display: block; color: var(--muted); font-size: 12px; font-family: var(--f-body); }
+.preset[aria-pressed="true"] { background: var(--cyan); color: var(--on-neon); box-shadow: 3px 3px 0 var(--shadow-c); }
+.preset[aria-pressed="true"] small { color: var(--on-neon); }
+.kat { display: grid; gap: 8px; }
+.kat h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 700; display: flex; gap: 10px; align-items: baseline; }
+.kat h3 button { font-size: 12px; letter-spacing: 0; text-transform: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--line); border-radius: 999px; padding: 4px 12px 4px 8px; background: var(--surface); font-size: 15px; user-select: none; }
+.chip input { width: 16px; height: 16px; margin: 0; accent-color: var(--pink); }
+.chip:has(input:checked) { background: var(--gold-soft); border-color: var(--edge); }
+.chip .cnt { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pool { display: grid; gap: 6px; }
+.meter { height: 14px; background: var(--surface-2); border-radius: 2px; overflow: hidden; position: relative; border: 2px solid var(--edge); }
+.meter i { position: absolute; inset: 0 auto 0 0; background: var(--lens); }
+.meter i.need { background: none; border-right: 3px solid var(--ink); }
+.warn { color: var(--bad); font-weight: 700; font-size: 14px; }
+.opts { display: flex; gap: 16px 24px; flex-wrap: wrap; align-items: center; }
+.opts label { display: inline-flex; gap: 8px; align-items: center; }
+select { font: inherit; padding: 6px 8px; border-radius: 4px; border: 2px solid var(--edge); background: var(--surface); color: var(--ink); }
+
+/* ---------- Turnierbaum ---------- */
+.bracket-head { display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-bottom: 20px; }
+.bracket-head h2 { font-family: var(--f-display); font-size: clamp(32px, 4vw, 52px); line-height: 1; color: var(--p1); text-shadow: var(--name-shadow); transform: skewX(-8deg); transform-origin: left; }
+.bracket-head .sub { color: var(--muted); margin-top: 6px; }
+.progress { height: 10px; background: var(--surface); border-radius: 2px; overflow: hidden; margin-top: 8px; max-width: 380px; border: 2px solid var(--edge); }
+.progress i { display: block; height: 100%; background: var(--lens); }
+.bracket-scroll { overflow-x: auto; padding: 0 8px 12px 0; }
+.bracket { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 20px; min-width: min-content; }
+.round { display: flex; flex-direction: column; }
+.round-h { font-family: var(--f-display); font-size: 17px; padding: 6px 10px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; background: var(--hdr); color: var(--hdr-ink); transform: skewX(-8deg); }
+.round-h small { font-family: var(--f-body); font-size: 13px; opacity: .75; }
+.round.final .round-h { background: var(--pink); color: #fff; }
+.round.later .round-h { opacity: .6; }
+.round.later .match { opacity: .8; }
+.round-body { display: flex; flex-direction: column; justify-content: space-around; flex: 1; gap: 10px; }
+.match { border: 2px solid var(--edge); border-radius: 4px; background: var(--surface); overflow: hidden; text-align: left; padding: 0; width: 100%; display: block; box-shadow: 3px 3px 0 var(--shadow-c); }
+.match .pl { display: flex; justify-content: space-between; gap: 6px; padding: 5px 10px; font-size: 15px; min-height: 30px; align-items: center; }
+.match .pl + .pl { border-top: 2px dashed var(--line); }
+.match .pl.win { font-weight: 700; background: var(--ok-soft); }
+.match .pl.win::after { content: "✓"; color: var(--ok); font-weight: 700; }
+.match .pl.lose { color: var(--muted); text-decoration: line-through; }
+.match .pl.tbd { color: var(--muted); font-style: italic; }
+.match.bye { border-style: dashed; box-shadow: none; }
+.match.planned { border-style: dashed; box-shadow: none; background: var(--surface-2); }
+.match.ready { cursor: pointer; border-color: var(--p1); }
+.match.ready:hover { background: var(--p1-soft); }
+.match.next { outline: 4px solid var(--yellow); outline-offset: 1px; }
+.match .foot { display: flex; justify-content: space-between; align-items: center; padding: 3px 10px; background: var(--surface-2); font-size: 12px; color: var(--muted); gap: 6px; }
+.match .foot button { background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; font-size: 12px; }
+
+/* ---------- Duell ---------- */
+.duel { display: grid; gap: 12px; }
+.ring { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; }
+.corner { min-width: 0; }
+.corner .who { font-size: 13px; text-transform: uppercase; letter-spacing: .14em; font-weight: 700; }
+.corner .nm { font-family: var(--f-display); font-size: clamp(30px, 4.4vw, 64px); line-height: 1; overflow-wrap: anywhere; text-shadow: var(--name-shadow); transform: skewX(-8deg); }
+.corner.a { color: var(--p1); }
+.corner.a .nm { transform-origin: left; }
+.corner.b { color: var(--p2); text-align: right; }
+.corner.b .nm { transform-origin: right; }
+.vs { font-family: var(--f-display); font-size: clamp(22px, 2.4vw, 34px); color: var(--on-neon); background: var(--yellow); border: 3px solid var(--edge); padding: 4px 16px; transform: skewX(-12deg) rotate(-4deg); box-shadow: 4px 4px 0 var(--shadow-c); }
+.meta { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; color: var(--muted); font-size: 15px; font-weight: 700; }
+.timer { height: 14px; border-radius: 2px; background: var(--surface); border: 2px solid var(--edge); overflow: hidden; }
+.timer i { display: block; height: 100%; background: var(--lens); width: 100%; transform-origin: left; }
+.timer.up { border-color: var(--pink); }
+.timer.fast { border-color: var(--pink); box-shadow: 0 0 0 3px var(--p1-soft); }
+.timer.fast i { background: repeating-linear-gradient(-45deg, var(--pink) 0 12px, var(--orange) 12px 24px); }
+input[type="range"] { accent-color: var(--pink); }
+.q { background: var(--surface); border: 3px solid var(--edge); border-radius: 6px; padding: clamp(14px, 2vw, 26px); display: grid; gap: 10px; box-shadow: var(--q-shadow); min-width: 0; position: relative; overflow: hidden; }
+.q::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--lens); }
+.q .ask { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.q .ask span { font-family: var(--f-display); font-size: clamp(14px, 1.3vw, 18px); background: var(--hdr); color: var(--hdr-ink); padding: 3px 12px; transform: skewX(-10deg); display: inline-block; }
+.q .cards-up { color: var(--pink); }
+.q .ex { font-family: var(--f-quote); font-style: italic; font-weight: 500; font-size: clamp(24px, 3vw, 44px); line-height: 1.2; text-wrap: balance; }
+.q .ex .ctx { font-style: normal; font-weight: 400; font-family: var(--f-body); color: var(--muted); font-size: .5em; display: block; margin-bottom: .3em; }
+.q .figname { font-family: var(--f-display); font-size: clamp(28px, 4.2vw, 64px); line-height: 1.05; overflow-wrap: anywhere; hyphens: auto; color: var(--p1); }
+.options { display: grid; gap: 10px; }
+.opt { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; background: var(--surface); border: 3px solid var(--edge); border-radius: 6px; padding: 8px 14px 8px 8px; min-height: 64px; box-shadow: 4px 4px 0 var(--shadow-c); }
+.opt .L { font-family: var(--f-display); font-size: clamp(30px, 3vw, 44px); line-height: 1; width: 1.5em; height: 1.5em; display: grid; place-items: center; border: 3px solid var(--edge); transform: skewX(-8deg); }
+.opt:nth-child(1) .L { background: var(--pink); color: #fff; }
+.opt:nth-child(2) .L { background: var(--cyan); color: var(--on-neon); }
+.opt:nth-child(3) .L { background: var(--yellow); color: var(--on-neon); }
+.opt .T { min-width: 0; }
+.opt .T.name { font-family: var(--f-display); font-size: clamp(24px, 2.7vw, 40px); line-height: 1.05; }
+.opt .T.sent { font-family: var(--f-quote); font-style: italic; font-weight: 500; font-size: clamp(19px, 2.1vw, 30px); line-height: 1.25; }
+.opt .T .real { display: block; font-family: var(--f-body); font-style: normal; font-weight: 700; font-size: 15px; color: var(--muted); margin-top: 4px; }
+.opt .marks { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.opt.right { border-color: var(--ok); background: var(--ok-soft); }
+.opt.right .L { background: var(--ok); color: var(--on); }
+.opt.dim .L, .opt.dim .T { opacity: .4; }
+.pill { display: inline-flex; align-items: center; gap: 4px; border-radius: 3px; padding: 3px 10px; font-weight: 700; font-size: 15px; color: var(--on); border: 2px solid var(--edge); transform: skewX(-8deg); }
+.pill.a { background: var(--p1); }
+.pill.b { background: var(--p2); }
+.verdict { border-radius: 6px; padding: 12px 18px; display: grid; gap: 6px; border: 3px solid var(--edge); background: var(--surface); box-shadow: 6px 6px 0 var(--shadow-c); }
+.verdict .head { font-family: var(--f-display); font-size: clamp(24px, 2.8vw, 40px); line-height: 1.05; }
+.verdict.a { background: var(--p1-soft); }
+.verdict.a .head { color: var(--p1); }
+.verdict.b { background: var(--p2-soft); }
+.verdict.b .head { color: var(--p2); }
+.verdict.tie { background: var(--gold-soft); }
+.verdict.tie .head { color: var(--ink); }
+.verdict .why { font-size: 18px; }
+.desk { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 16px; align-items: center; background: var(--surface-2); border: 2px dashed var(--edge); border-radius: 6px; padding: 10px 16px; }
+@media (max-width: 760px) { .desk { grid-template-columns: minmax(0, 1fr); } .ring { grid-template-columns: minmax(0,1fr); justify-items: start; } .corner.b { text-align: left; } .corner.b .nm { transform-origin: left; } }
+.seat { display: grid; gap: 6px; }
+.seat .lab { font-size: 14px; color: var(--muted); }
+.seat .lab b { color: var(--ink); }
+.seat.b { justify-items: end; text-align: right; }
+@media (max-width: 760px) { .seat.b { justify-items: start; text-align: left; } }
+.abc { display: flex; gap: 8px; }
+.abc button { width: 56px; height: 48px; border-radius: 4px; border: 3px solid var(--edge); background: var(--surface); font-family: var(--f-display); font-size: 24px; line-height: 1; }
+.seat.a .abc button[aria-pressed="true"] { background: var(--p1); color: var(--on); box-shadow: 3px 3px 0 var(--shadow-c); }
+.seat.b .abc button[aria-pressed="true"] { background: var(--p2); color: var(--on); box-shadow: 3px 3px 0 var(--shadow-c); }
+.center-act { display: grid; gap: 6px; justify-items: center; }
+.small-acts { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+/* ---------- Sieg ---------- */
+.done { display: grid; justify-items: center; text-align: center; gap: 14px; padding-block: 24px; position: relative; isolation: isolate; overflow: hidden; border-radius: 8px; }
+.done::before { content: ""; position: absolute; inset: -40%; z-index: -1; background: repeating-conic-gradient(from 0deg at 50% 45%, var(--gold-soft) 0 8deg, transparent 8deg 16deg); opacity: .9; }
+.done .eyebrow { font-family: var(--f-display); font-size: 18px; background: var(--hdr); color: #ffe14d; padding: 4px 14px; transform: skewX(-10deg); }
+.done .champ { font-family: var(--f-display); font-size: clamp(56px, 11vw, 168px); line-height: .95; overflow-wrap: anywhere; background: linear-gradient(180deg, #ffffff 0%, #ffd6ec 30%, #ff2e88 48%, #7b2cff 54%, #00c7d9 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: 3px var(--edge); transform: skewX(-8deg); filter: drop-shadow(6px 6px 0 var(--shadow-c)); padding-inline: .1em; }
+.done svg { width: 120px; height: 120px; }
+.done .facts { color: var(--muted); font-weight: 700; }
+.runner { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; font-size: 18px; }
+
+/* ---------- Overlay ---------- */
+.overlay { position: fixed; inset: 0; background: rgba(12,6,30,.6); display: flex; align-items: flex-start; justify-content: center; padding: max(24px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 24px max(16px, env(safe-area-inset-left, 0px)); z-index: 50; overflow-y: auto; }
+.sheet { background: var(--surface); color: var(--ink); border: 3px solid var(--edge); border-radius: 6px; max-width: 1100px; width: 100%; padding: 20px 22px; box-shadow: 8px 8px 0 var(--pink); display: grid; gap: 14px; }
+.sheet-h { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.sheet-h h2 { font-family: var(--f-display); font-size: 30px; line-height: 1; }
+.gl { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.gl article { border: 2px solid var(--edge); border-radius: 4px; padding: 10px 12px; display: grid; gap: 4px; background: var(--surface-2); }
+.gl h4 { margin: 0; font-family: var(--f-display); font-weight: 400; font-size: 20px; line-height: 1.05; color: var(--p1); }
+.gl p { margin: 0; font-size: 15px; }
+.gl .bsp { font-family: var(--f-quote); font-style: italic; color: var(--muted); }
+.gl-kat { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 700; margin-top: 4px; }
+.confirm { max-width: 480px; }
+.toast { position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--hdr); color: var(--hdr-ink); border: 2px solid var(--yellow); padding: 10px 18px; border-radius: 4px; z-index: 60; font-size: 15px; max-width: calc(100% - 32px); }
+
+/* Dreier-Duell */
+.ring.three { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); }
+.ring.three .corner .nm { font-size: clamp(26px, 3.4vw, 50px); }
+.corner.c { color: var(--p3); text-align: center; }
+.corner.c .nm { transform-origin: center; }
+.corner.out { opacity: .35; }
+.corner.out .nm { text-decoration: line-through; text-shadow: none; }
+.pill.c { background: var(--p3); }
+.verdict.c { background: var(--p3-soft); }
+.verdict.c .head { color: var(--p3); }
+.seat.c .abc button[aria-pressed="true"] { background: var(--p3); color: var(--on); box-shadow: 3px 3px 0 var(--shadow-c); }
+.desk.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.desk.three .center-act { grid-column: 1 / -1; }
+.desk.three .seat.c { justify-items: center; text-align: center; }
+.seat.out { opacity: .5; align-self: center; }
+@media (max-width: 760px) { .ring.three { grid-template-columns: minmax(0, 1fr); } .desk.three { grid-template-columns: minmax(0, 1fr); } .desk.three .seat.c { justify-items: start; text-align: left; } .corner.c { text-align: left; } }
+.modus { border: 2px solid var(--line); border-radius: 4px; padding: 8px 12px 10px; margin: 0; display: flex; gap: 8px 18px; flex-wrap: wrap; }
+.modus legend { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 700; padding: 0 4px; }
+.modus label { display: inline-flex; gap: 6px; align-items: baseline; font-weight: 700; }
+.modus input { accent-color: var(--pink); }
+.modus small { font-weight: 400; color: var(--muted); }
+
+@keyframes pop { from { transform: scale(.96) translateY(6px); opacity: .3; } to { transform: none; opacity: 1; } }
+.verdict, .q { animation: pop .22s ease-out; }
+@keyframes pulse { 50% { opacity: .3; } }
+.cards-up { animation: pulse .6s ease-in-out 5; color: var(--pink) !important; font-family: var(--f-display); }
+@keyframes zoom { from { transform: skewX(-8deg) scale(.6); opacity: 0; } to { transform: skewX(-8deg); opacity: 1; } }
+.done .champ { animation: zoom .5s cubic-bezier(.2,1.4,.4,1); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="neon">RHETORIK</span><span class="duell">RUMBLE</span></div>
+    <div class="status" id="status"></div>
+    <div class="tools">
+      <button class="tbtn" id="btnGlossar" type="button">Spickzettel</button>
+      <button class="tbtn" id="btnMusik" type="button" hidden>Musik: an</button>
+      <button class="tbtn" id="btnNeu" type="button" hidden>Neues Turnier</button>
+      <button class="tbtn" id="btnTheme" type="button">Hell / Dunkel</button>
+      <button class="tbtn" id="btnFull" type="button">Vollbild</button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main"></main>
+<div id="layer"></div>
+
+<script>
+// Fragenpool Rhetorik-Duell
+// bsp: [Beispieltext, Erklärung (warum es diese Figur ist), [weitere Figuren, die im Beispiel AUCH stecken]]
+// stufe: 1 = Grundwissen (6. Kl.), 2 = erweitert (7. Kl.), 3 = alle (8. Kl.)
+const KATEGORIEN = {
+  klang: "Klang & Wortbildung",
+  bild: "Bildhafte Figuren",
+  gedanke: "Gedankenfiguren",
+  satz: "Wiederholung & Satzbau"
+};
+
+const FIGUREN = [
+  // ---------- Klang & Wortbildung ----------
+  { id: "alliteration", name: "Alliteration", akk: "eine Alliteration", kat: "klang", stufe: 1,
+    def: "Benachbarte Wörter beginnen mit dem gleichen Anlaut.",
+    nahe: ["onomatopoesie", "anapher", "repetitio", "neologismus"],
+    bsp: [
+      ["Milch macht müde Männer munter.", "Vier Wörter hintereinander beginnen mit M.", []],
+      ["Fischers Fritz fischt frische Fische.", "Gleicher Anlaut F bei allen Wörtern.", []],
+      ["Bei Wind und Wetter waren wir im Wald.", "Wind, Wetter, waren, wir, Wald: lauter W-Anlaute.", []],
+      ["Bunte Blätter bedecken den Boden.", "Bunte, Blätter, bedecken, Boden: gleicher Anlaut B.", []],
+      ["Frisch, frei, fröhlich, fromm!", "Wahlspruch der Turner: viermal F am Wortanfang.", ["akkumulation"]],
+      ["Das Schiff ging mit Mann und Maus unter.", "Die Paarformel „Mann und Maus“ lebt vom gleichen Anlaut.", []],
+      ["Super Sound, satte Sparpreise: Sichern Sie sich Ihr Smartphone!", "Werbesprache mit gehäuftem S-Anlaut.", []],
+      ["Kleine Kinder klettern kichernd auf den Kirschbaum.", "Gehäufter K-Anlaut.", []]
+    ] },
+  { id: "onomatopoesie", name: "Onomatopoesie", akk: "eine Onomatopoesie (Lautmalerei)", kat: "klang", stufe: 1,
+    def: "Lautmalerei: Wörter ahmen Geräusche oder Klänge nach.",
+    nahe: ["alliteration", "neologismus", "personifikation"],
+    bsp: [
+      ["Im Wald gurgelt ein Bach.", "„gurgeln“ ahmt das Geräusch des Wassers nach.", []],
+      ["Peng! Die Tür fiel ins Schloss.", "„Peng“ bildet den Knall lautlich ab.", ["ellipse"]],
+      ["Das Feuer knistert und prasselt im Kamin.", "„knistern“ und „prasseln“ klingen wie das Feuer.", []],
+      ["Kikeriki, kräht der Hahn um fünf Uhr früh.", "„Kikeriki“ ahmt den Hahnenschrei nach.", ["alliteration"]],
+      ["Draußen plätschert der Regen auf das Blechdach.", "„plätschern“ klingt wie fallendes Wasser.", []],
+      ["Ticktack, ticktack – die Uhr läuft ab.", "„Ticktack“ ahmt das Ticken der Uhr nach.", ["repetitio", "personifikation"]],
+      ["Die Bienen summen und brummen im Klee.", "„summen“ und „brummen“ bilden das Geräusch der Bienen nach.", []],
+      ["Er biss ins Brot – knack! – und der Zahn war ab.", "„knack“ macht das Geräusch hörbar.", ["parenthese", "alliteration"]]
+    ] },
+  { id: "neologismus", name: "Neologismus", akk: "einen Neologismus", kat: "klang", stufe: 1,
+    def: "Wortneuschöpfung: ein neu gebildetes Wort.",
+    nahe: ["onomatopoesie", "metapher", "euphemismus"],
+    bsp: [
+      ["Diese Flasche ist unkaputtbar.", "„unkaputtbar“ war eine neu erfundene Wortbildung der Werbung.", []],
+      ["Die Wutbürger gingen auf die Straße.", "„Wutbürger“ ist eine neue Wortschöpfung (Wort des Jahres 2010).", []],
+      ["Wir brauchen dringend eine Entschleunigung des Alltags.", "„Entschleunigung“ wurde als Gegenwort zu „Beschleunigung“ neu gebildet.", []],
+      ["Im Lockdown blieben alle zu Hause.", "„Lockdown“ ist ein neu ins Deutsche gekommenes Wort.", []],
+      ["Er googelt jede Kleinigkeit sofort.", "„googeln“ ist ein neu gebildetes Verb aus einem Firmennamen.", []],
+      ["Die Regierung warnt vor einem Cyberkrieg.", "„Cyberkrieg“ ist eine neue Zusammensetzung.", []],
+      ["Seit dem Umzug ist mein Opa ein richtiger Smartphone-Senior.", "„Smartphone-Senior“ ist eine neu erfundene Wortbildung.", ["alliteration"]],
+      ["Am Sonntag gibt es bei uns einen gemütlichen Brunch.", "„Brunch“ ist aus breakfast + lunch neu zusammengesetzt.", []]
+    ] },
+
+  // ---------- Bildhafte Figuren ----------
+  { id: "metapher", name: "Metapher", akk: "eine Metapher", kat: "bild", stufe: 1,
+    def: "Bedeutungsübertragung: ein Wort wird in einem fremden Zusammenhang verwendet (Vergleich ohne „wie“).",
+    nahe: ["vergleich", "metonymie", "hyperbel", "euphemismus"],
+    bsp: [
+      ["Das Kamel ist das Schiff der Wüste.", "Das Kamel wird ohne „wie“ mit einem Schiff gleichgesetzt.", []],
+      ["Mit dieser Antwort hast du den Nagel auf den Kopf getroffen.", "Bildlich übertragen: genau das Richtige gesagt.", []],
+      ["Sie hat ein Herz aus Stein.", "Das Herz ist nicht wirklich aus Stein: übertragene Bedeutung für Gefühlskälte.", []],
+      ["Die Prüfung war ein Kinderspiel.", "„Kinderspiel“ wird übertragen für „sehr leicht“ verwendet.", []],
+      ["Jakob ist der Einstein in dieser Klasse.", "Jakob wird ohne „wie“ mit Einstein gleichgesetzt.", []],
+      ["Mein Kopf ist heute ein Sieb.", "Ein Sieb lässt alles durch: Bild für Vergesslichkeit.", []],
+      ["Sie genießt ihren Lebensabend am Wörthersee.", "„Abend“ wird auf das Alter übertragen.", []],
+      ["Er ist das schwarze Schaf der Familie.", "Bildlich für den Außenseiter, ganz ohne „wie“.", []]
+    ] },
+  { id: "vergleich", name: "Vergleich", akk: "einen Vergleich", kat: "bild", stufe: 1,
+    def: "Zwei Bereiche werden über eine Gemeinsamkeit verknüpft, meist mit „wie“ oder „als ob“.",
+    nahe: ["metapher", "personifikation", "hyperbel"],
+    bsp: [
+      ["Achill ist stark wie ein Löwe.", "Verknüpfung mit „wie“: Gemeinsamkeit ist die Stärke.", []],
+      ["Er schläft wie ein Murmeltier.", "Vergleichswort „wie“.", []],
+      ["Sie schwimmt wie ein Fisch.", "Vergleichswort „wie“.", []],
+      ["Die Straße war glatt wie ein Spiegel.", "Vergleichswort „wie“.", []],
+      ["Das Mädchen ist frisch wie der Morgentau.", "Vergleichswort „wie“.", []],
+      ["Er ist schlauer als ein Fuchs.", "Vergleich mit „als“.", []],
+      ["Die Wohnung sah aus, als ob eine Bombe eingeschlagen hätte.", "Vergleich mit „als ob“ (zugleich übertrieben).", ["hyperbel", "hypotaxe"]],
+      ["Ihre Hände waren kalt wie Eis.", "Vergleichswort „wie“.", []]
+    ] },
+  { id: "personifikation", name: "Personifikation", akk: "eine Personifikation", kat: "bild", stufe: 1,
+    def: "Vermenschlichung: Dinge, Tiere oder Begriffe bekommen menschliche Eigenschaften.",
+    nahe: ["vergleich", "metonymie", "onomatopoesie", "hyperbel"],
+    bsp: [
+      ["Die Sonne lacht vom Himmel.", "Lachen kann nur ein Mensch.", []],
+      ["Der Wind pfiff ein lustiges Lied.", "Der Wind singt wie ein Mensch ein Lied.", ["onomatopoesie"]],
+      ["Mutter Natur hat uns einen goldenen Herbst geschenkt.", "Die Natur wird zur schenkenden Mutter.", []],
+      ["Mein Wecker hat mich heute gnadenlos aus dem Schlaf gerissen.", "„gnadenlos“ ist eine menschliche Eigenschaft.", []],
+      ["Die Stadt schläft noch.", "Schlafen wird auf die Stadt übertragen.", []],
+      ["Der Computer weigert sich, die Datei zu öffnen.", "Sich weigern ist menschliches Verhalten.", []],
+      ["Die Blumen lassen traurig ihre Köpfe hängen.", "Blumen bekommen Gefühle und Köpfe.", []],
+      ["Der Hunger nagt an mir.", "Der Hunger handelt wie ein Lebewesen.", []]
+    ] },
+  { id: "metonymie", name: "Metonymie", akk: "eine Metonymie", kat: "bild", stufe: 2,
+    def: "Ein Begriff wird durch einen sachlich zusammenhängenden ersetzt (z. B. Ort für Personen, Gefäß für Inhalt, Autor für Werk).",
+    nahe: ["metapher", "personifikation", "euphemismus"],
+    bsp: [
+      ["Die Schule dankt dem Herrn Bürgermeister.", "Die Schule steht für die Menschen, die dort arbeiten (Ort für Personen).", ["personifikation"]],
+      ["Komm, wir trinken noch ein Glas.", "Gemeint ist der Inhalt, nicht das Glas (Gefäß für Inhalt).", []],
+      ["Wir lesen gerade Schiller im Unterricht.", "Schiller steht für seine Werke (Autor für Werk).", []],
+      ["Brüssel hat ein neues Gesetz beschlossen.", "Brüssel steht für die EU-Institutionen (Ort für Institution).", ["personifikation"]],
+      ["Er hat schon den dritten Teller aufgegessen.", "Gegessen wird das Essen, nicht der Teller (Gefäß für Inhalt).", []],
+      ["Schau mal, da drüben sitzt Brille!", "Die Brille steht für die Person, die sie trägt.", []],
+      ["Das Weiße Haus hat sich noch nicht geäußert.", "Das Gebäude steht für die US-Regierung.", ["personifikation"]],
+      ["Der ganze Saal applaudierte begeistert.", "Der Saal steht für die Menschen darin.", ["personifikation", "hyperbel"]]
+    ] },
+  { id: "symbol", name: "Symbol", akk: "ein Symbol", kat: "bild", stufe: 2,
+    def: "Ein Sinnbild: ein konkreter Gegenstand (oder eine Farbe) verweist auf etwas Allgemeines.",
+    nahe: ["vergleich", "personifikation", "euphemismus"],
+    bsp: [
+      ["Auf der Friedensdemo trugen viele Fahnen mit einer weißen Taube.", "Die weiße Taube ist Sinnbild für den Frieden.", []],
+      ["Er malte ein rotes Herz neben ihren Namen.", "Das Herz steht für die Liebe.", []],
+      ["Bei der Hochzeit steckten sie einander die Ringe an.", "Der Ring (ohne Anfang und Ende) steht für ewige Treue.", []],
+      ["Zum Begräbnis kamen alle in Schwarz.", "Die Farbe Schwarz steht für Trauer und Tod.", []],
+      ["Zu Silvester verschenken wir Glücksschweinchen und Kleeblätter.", "Schwein und Kleeblatt stehen für Glück.", []],
+      ["Am Ende der Geschichte geht über dem zerstörten Dorf die Sonne auf.", "Der Sonnenaufgang steht für Hoffnung und Neubeginn.", []],
+      ["Über dem Eingang der Kirche hing ein schlichtes Kreuz.", "Das Kreuz steht für den christlichen Glauben.", []]
+    ] },
+  { id: "allegorie", name: "Allegorie", akk: "eine Allegorie", kat: "bild", stufe: 3,
+    def: "Ein abstrakter Begriff wird durch ein ausgestaltetes Bild veranschaulicht, oft durch eine Person.",
+    nahe: ["vergleich", "metonymie", "hyperbel"],
+    bsp: [
+      ["Justitia hält mit verbundenen Augen ihre Waage.", "Die Frauengestalt verkörpert die Gerechtigkeit.", []],
+      ["Gevatter Tod stand mit seiner Sense vor der Tür.", "Der Tod wird als Mann mit Sense dargestellt.", []],
+      ["Amor hat ihn mit seinem Pfeil getroffen.", "Die Figur Amor verkörpert die Liebe.", []],
+      ["Fortuna dreht ihr Rad: Heute bist du oben, morgen unten.", "Die Göttin Fortuna verkörpert das wechselhafte Glück.", ["antithese", "parallelismus", "ellipse"]],
+      ["Die Freiheitsstatue reckt ihre Fackel in den Himmel.", "Die Frauenfigur verkörpert die Freiheit.", []],
+      ["Frau Welt ist vorne wunderschön, doch ihr Rücken ist voller Würmer.", "Mittelalterliches Bild: Die schöne Frau verkörpert die verführerische, vergängliche Welt.", ["antithese"]],
+      ["Der Winter, ein grimmiger alter Mann, zog mit eisigem Atem durchs Land.", "Die Jahreszeit wird als ausgestaltete Figur dargestellt.", ["parenthese"]]
+    ] },
+
+  // ---------- Gedankenfiguren ----------
+  { id: "hyperbel", name: "Hyperbel", akk: "eine Hyperbel", kat: "gedanke", stufe: 1,
+    def: "Starke Übertreibung.",
+    nahe: ["ironie", "litotes", "klimax", "vergleich"],
+    bsp: [
+      ["Das hab ich dir schon tausendmal gesagt!", "„tausendmal“ ist stark übertrieben.", []],
+      ["Ich warte hier schon seit Ewigkeiten.", "Niemand wartet wirklich ewig.", []],
+      ["Mein Rucksack wiegt eine Tonne.", "Maßlos übertriebene Gewichtsangabe.", []],
+      ["Ich bin so hungrig, ich könnte ein ganzes Pferd essen.", "Starke Übertreibung des Hungers.", []],
+      ["Sie weinte ein Meer von Tränen.", "Ein „Meer“ von Tränen ist stark übertrieben (und bildhaft).", ["metapher"]],
+      ["Ich habe dich ja hundert Jahre nicht gesehen!", "„hundert Jahre“ übertreibt die Zeitspanne.", []],
+      ["Für die Hausübung habe ich keine einzige Sekunde Zeit.", "Übertreibung: Ein paar Sekunden hat man immer.", ["inversion"]],
+      ["Vor dem Kino stand eine endlos lange Schlange.", "Keine Schlange ist endlos.", ["metapher"]]
+    ] },
+  { id: "litotes", name: "Litotes", akk: "eine Litotes", kat: "gedanke", stufe: 2,
+    def: "Untertreibung durch Verneinung des Gegenteils.",
+    nahe: ["ironie", "hyperbel", "correctio"],
+    bsp: [
+      ["Das war nicht schlecht.", "„nicht schlecht“ verneint das Gegenteil und meint „gut“.", []],
+      ["Er ist nicht unbegabt.", "Gemeint ist: Er ist begabt.", []],
+      ["Das Essen war gar nicht so übel.", "Gemeint ist: Es war gut.", []],
+      ["Ich bin nicht unglücklich über das Ergebnis.", "Gemeint ist: Ich bin froh darüber.", []],
+      ["Das ist kein kleines Problem.", "Gemeint ist: ein großes Problem.", []],
+      ["Sie hat nicht wenig Geld.", "Gemeint ist: Sie ist reich.", []],
+      ["Der Weg zur Hütte war nicht ganz ungefährlich.", "Gemeint ist: Er war gefährlich.", []]
+    ] },
+  { id: "euphemismus", name: "Euphemismus", akk: "einen Euphemismus", kat: "gedanke", stufe: 1,
+    def: "Beschönigung: Etwas Unangenehmes wird freundlicher ausgedrückt.",
+    nahe: ["ironie", "hyperbel", "metonymie", "neologismus"],
+    bsp: [
+      ["Der alte Mann ist friedlich entschlafen.", "„entschlafen“ beschönigt „gestorben“.", ["metapher"]],
+      ["Die Firma muss leider Mitarbeiter freisetzen.", "„freisetzen“ beschönigt „entlassen“.", ["personifikation"]],
+      ["Das Unternehmen meldet ein negatives Wachstum.", "„negatives Wachstum“ beschönigt „Verlust“.", ["personifikation"]],
+      ["Meine Tante hat eine vollschlanke Figur.", "„vollschlank“ beschönigt „dick“.", []],
+      ["Er hat gewisse Schwierigkeiten mit der Wahrheit.", "Beschönigend für „Er lügt“.", []],
+      ["Wir haben gerade einen kleinen finanziellen Engpass.", "Beschönigend für „Wir haben kein Geld“.", []],
+      ["Der Patient ist gestern von uns gegangen.", "„von uns gegangen“ beschönigt „gestorben“.", ["metapher"]],
+      ["Die Klasse ist heute etwas lebhafter als sonst.", "„lebhaft“ beschönigt „laut und unruhig“.", ["ironie", "vergleich"]]
+    ] },
+  { id: "ironie", name: "Ironie", akk: "Ironie", kat: "gedanke", stufe: 1,
+    def: "Man sagt etwas und meint erkennbar das Gegenteil.",
+    nahe: ["euphemismus", "hyperbel", "rhetorischefrage", "litotes"],
+    bsp: [
+      ["(Das Glas fällt zu Boden.) Na, das hast du ja prima hingekriegt!", "Gemeint ist das Gegenteil von „prima“.", []],
+      ["(Bei strömendem Regen:) Herrliches Wetter heute!", "Das Wetter ist alles andere als herrlich.", ["ellipse"]],
+      ["(Der Zug hat 90 Minuten Verspätung.) Pünktlich wie immer!", "Gemeint ist: unpünktlich wie immer.", ["ellipse", "vergleich"]],
+      ["(Das Zimmer ist völlig verwüstet.) Sehr ordentlich hier, gratuliere!", "Gemeint ist das Gegenteil von ordentlich.", ["ellipse"]],
+      ["(Nach einem Fünfer:) Auf diese Schularbeit hast du sicher zwei Wochen gelernt.", "Gemeint ist: Du hast gar nicht gelernt.", ["hyperbel"]],
+      ["(Er hat ihr Geheimnis weitererzählt.) Du bist mir ja ein schöner Freund!", "Gemeint ist: ein schlechter Freund.", []],
+      ["(Das Handy ist schon wieder kaputt.) Tolle Qualität, wirklich!", "Gemeint ist: miserable Qualität.", ["ellipse"]]
+    ] },
+  { id: "rhetorischefrage", name: "Rhetorische Frage", akk: "eine rhetorische Frage", kat: "gedanke", stufe: 1,
+    def: "Scheinfrage, auf die keine Antwort erwartet wird, weil die Antwort klar ist.",
+    nahe: ["ironie", "ellipse", "paradoxon", "hyperbel"],
+    bsp: [
+      ["Wer kann das schon verstehen?", "Erwartete Antwort: niemand. Eine echte Antwort ist nicht gewollt.", []],
+      ["Soll das wirklich so weitergehen?", "Die Antwort „Nein“ ist klar.", []],
+      ["Bin ich etwa euer Diener?", "Die Antwort „Nein“ ist klar.", []],
+      ["Ist das nicht wunderbar?", "Die Antwort „Doch!“ wird vorausgesetzt.", []],
+      ["Wer will schon freiwillig am Samstag in die Schule gehen?", "Erwartete Antwort: niemand.", []],
+      ["Haben wir nicht alle schon einmal Fehler gemacht?", "Die Antwort „Ja“ ist selbstverständlich.", []],
+      ["Wie oft soll ich dir das eigentlich noch sagen?", "Keine Zahl wird erwartet, sondern ein Vorwurf ausgedrückt.", []],
+      ["Ist das dein Ernst?", "Keine echte Frage, sondern Ausdruck von Empörung.", []]
+    ] },
+  { id: "antithese", name: "Antithese", akk: "eine Antithese", kat: "gedanke", stufe: 1,
+    def: "Gegenüberstellung gegensätzlicher Begriffe oder Gedanken.",
+    nahe: ["oxymoron", "paradoxon", "chiasmus", "parallelismus"],
+    bsp: [
+      ["Himmelhoch jauchzend, zum Tode betrübt.", "Höchste Freude und tiefste Trauer stehen einander gegenüber (Goethe).", ["hyperbel", "parallelismus", "ellipse"]],
+      ["Der Geist ist willig, aber das Fleisch ist schwach.", "willig – schwach, Geist – Fleisch: Gegensätze werden gegenübergestellt.", ["parallelismus"]],
+      ["Jung und Alt kamen zum Sommerfest.", "Die Gegensätze jung und alt werden nebeneinandergestellt.", []],
+      ["Arm und Reich leben hier Tür an Tür.", "Die Gegensätze arm und reich werden gegenübergestellt.", []],
+      ["Wir sind klein, doch unsere Träume sind riesig.", "klein – riesig wird gegenübergestellt.", ["parallelismus"]],
+      ["Was gestern noch wahr war, ist heute schon falsch.", "gestern – heute, wahr – falsch.", ["hypotaxe"]],
+      ["Die einen feiern, die anderen trauern.", "feiern – trauern wird gegenübergestellt.", ["parallelismus"]],
+      ["Draußen tobte der Sturm, drinnen war es still und warm.", "Draußen – drinnen, Sturm – Stille.", ["parallelismus", "personifikation", "metapher"]]
+    ] },
+  { id: "oxymoron", name: "Oxymoron", akk: "ein Oxymoron", kat: "gedanke", stufe: 1, auchImmer: ["antithese"],
+    def: "Verbindung zweier Begriffe, die einander eigentlich ausschließen (meist in einem Wort oder einer Wortgruppe).",
+    nahe: ["paradoxon", "antithese", "pleonasmus"],
+    bsp: [
+      ["Mein Opa fährt eine schnelle Schnecke.", "„schnell“ und „Schnecke“ widersprechen einander in einer Wortgruppe.", ["alliteration"]],
+      ["Zwischen den beiden herrscht eine echte Hassliebe.", "Hass und Liebe in einem Wort.", []],
+      ["Der Abschied war bittersüß.", "bitter und süß in einem Wort.", []],
+      ["Auf ihrem Gesicht lag ein stummer Schrei.", "Ein Schrei kann eigentlich nicht stumm sein.", []],
+      ["Na, alter Knabe, wie geht's?", "„alt“ und „Knabe“ schließen einander aus.", []],
+      ["Er war ihr geliebter Feind.", "„geliebt“ und „Feind“ widersprechen einander.", []],
+      ["Es herrschte ein beredtes Schweigen.", "Schweigen kann eigentlich nicht beredt sein.", []],
+      ["In der Wüste fanden sie eine trockene Quelle.", "„trocken“ und „Quelle“ schließen einander aus.", []]
+    ] },
+  { id: "paradoxon", name: "Paradoxon", akk: "ein Paradoxon", kat: "gedanke", stufe: 2, auchImmer: ["antithese"],
+    def: "Eine scheinbar widersprüchliche Aussage, die auf den zweiten Blick einen tieferen Sinn hat.",
+    nahe: ["oxymoron", "antithese", "ironie"],
+    bsp: [
+      ["Weniger ist mehr.", "Scheinbar unsinnig, meint aber: Beschränkung wirkt oft besser.", ["oxymoron"]],
+      ["Ich weiß, dass ich nichts weiß.", "Widersprüchlich, aber sinnvoll (Sokrates).", ["hypotaxe"]],
+      ["Einigen wir uns darauf, dass wir uns nicht einigen können!", "Eine Einigung über die Nicht-Einigung.", ["hypotaxe"]],
+      ["Wer sein Leben retten will, wird es verlieren.", "Scheinbarer Widerspruch mit tieferem Sinn (Bibel).", ["hypotaxe"]],
+      ["Das einzig Beständige ist der Wandel.", "Beständigkeit und Wandel scheinen sich auszuschließen.", []],
+      ["Je mehr ich lerne, desto weniger weiß ich.", "Scheinbar widersprüchlich: Wer mehr lernt, erkennt, was er alles nicht weiß.", ["hypotaxe"]],
+      ["Der Weg ist das Ziel.", "Weg und Ziel scheinen Gegensätze zu sein, gemeint ist: Das Unterwegssein zählt.", ["metapher"]]
+    ] },
+  { id: "klimax", name: "Klimax", akk: "eine Klimax", kat: "gedanke", stufe: 1,
+    def: "Schrittweise Steigerung, meist in drei Stufen.",
+    nahe: ["akkumulation", "correctio", "hyperbel", "anapher"],
+    bsp: [
+      ["Ich kam, ich sah, ich siegte.", "Steigerung bis zum Sieg (Caesar).", ["akkumulation", "anapher", "parallelismus", "parataxe"]],
+      ["Er bat, flehte, schrie um Hilfe.", "Die Verben werden immer stärker.", ["akkumulation"]],
+      ["Erst flüsterte sie, dann sprach sie lauter, schließlich brüllte sie.", "Die Lautstärke steigt Stufe für Stufe.", ["akkumulation", "parallelismus", "parataxe"]],
+      ["Eine Minute, eine Stunde, einen ganzen Tag hat er gewartet.", "Die Zeitspanne wird immer größer.", ["akkumulation", "anapher", "hyperbel", "inversion"]],
+      ["Sie hatte Angst, dann Panik, schließlich Todesangst.", "Das Gefühl steigert sich.", ["akkumulation", "ellipse"]],
+      ["Er klagte, er jammerte, er tobte.", "Das Verhalten wird immer heftiger.", ["akkumulation", "anapher", "parallelismus", "parataxe"]],
+      ["Der Film war gut, besser als erwartet, ja geradezu großartig.", "Das Urteil steigert sich.", ["akkumulation", "correctio"]],
+      ["Erst ein Tropfen, dann ein Rinnsal, schließlich ein reißender Fluss.", "Vom Tropfen bis zum Fluss: Steigerung.", ["akkumulation", "ellipse", "metapher"]]
+    ] },
+  { id: "correctio", name: "Correctio", akk: "eine Correctio", kat: "gedanke", stufe: 2,
+    def: "Berichtigung: Ein Ausdruck wird nachträglich durch einen treffenderen ersetzt.",
+    nahe: ["klimax", "parenthese", "litotes"],
+    bsp: [
+      ["Diese Äpfel haben einen guten, nein, den besten Geschmack.", "„nein“ leitet die Berichtigung ein.", ["klimax"]],
+      ["Er ist ein guter, ach was, ein großartiger Spieler.", "„ach was“ korrigiert den zu schwachen Ausdruck.", ["klimax"]],
+      ["Sie ging, nein, sie rannte davon.", "„nein“ berichtigt „ging“ zu „rannte“.", ["klimax"]],
+      ["Das war ein Fehler, schlimmer noch, eine Katastrophe.", "Der erste Ausdruck wird verbessert.", ["klimax", "ellipse"]],
+      ["Ich mag dich, nein, ich liebe dich!", "„nein“ leitet die Berichtigung ein.", ["klimax"]],
+      ["Er war dumm, nein, besser gesagt: unvorsichtig.", "Der Ausdruck wird nachträglich berichtigt.", ["ellipse"]],
+      ["Wir haben verloren, oder sagen wir lieber: Wir haben viel gelernt.", "Die Aussage wird korrigiert (und dabei beschönigt).", ["euphemismus"]]
+    ] },
+
+  // ---------- Wiederholung & Satzbau ----------
+  { id: "anapher", name: "Anapher", akk: "eine Anapher", kat: "satz", stufe: 1,
+    def: "Wiederholung desselben Wortes oder derselben Wortgruppe am Anfang aufeinanderfolgender Sätze oder Satzteile.",
+    nahe: ["epipher", "repetitio", "parallelismus", "alliteration"],
+    bsp: [
+      ["Ich liebe meinen Beruf. Ich liebe meine Heimat. Ich liebe meine Familie.", "„Ich liebe“ steht am Anfang jedes Satzes.", ["parallelismus", "parataxe"]],
+      ["Schön ist das Glück, schön die Liebe.", "„Schön“ wird am Anfang wiederholt.", ["parallelismus", "inversion", "ellipse"]],
+      ["Wer nicht kämpft, hat schon verloren. Wer nicht hofft, hat schon aufgegeben.", "„Wer nicht“ steht am Satzanfang.", ["parallelismus", "hypotaxe"]],
+      ["Das ist gut! Das ist richtig! Das wollen wir tun!", "„Das“ eröffnet jeden Satz.", ["parallelismus", "klimax", "parataxe"]],
+      ["Jeder Tag ein Abenteuer, jeder Tag eine Chance.", "„Jeder Tag“ wird am Anfang wiederholt.", ["parallelismus", "ellipse", "metapher"]],
+      ["Nie wieder Krieg, nie wieder Hass!", "„Nie wieder“ wird am Anfang wiederholt.", ["parallelismus", "ellipse"]],
+      ["Er lacht nicht laut, er lacht lieber leise.", "„Er lacht“ wird am Satzanfang wiederholt.", ["parallelismus", "alliteration", "antithese"]],
+      ["Mit dir will ich lachen, mit dir will ich weinen.", "„Mit dir will ich“ wird am Anfang wiederholt.", ["parallelismus", "antithese"]]
+    ] },
+  { id: "epipher", name: "Epipher", akk: "eine Epipher", kat: "satz", stufe: 1,
+    def: "Wiederholung desselben Wortes oder derselben Wortgruppe am Ende aufeinanderfolgender Sätze oder Satzteile.",
+    nahe: ["anapher", "repetitio", "parallelismus"],
+    bsp: [
+      ["Deine Augen sind wie Sterne, wie funkelnd leuchtende Sterne!", "„Sterne“ wird am Ende wiederholt.", ["vergleich", "parallelismus"]],
+      ["Sein Vater war ein Lügner, sein Großvater war ein Lügner, und er ist auch ein Lügner.", "„ein Lügner“ steht am Ende jedes Satzteils.", ["parallelismus", "anapher"]],
+      ["Sie kam zu spät. Er kam zu spät. Alle kamen zu spät.", "„kam zu spät“ steht am Satzende.", ["parallelismus", "parataxe", "klimax"]],
+      ["Das Recht ist auf unserer Seite, die Wahrheit ist auf unserer Seite.", "„auf unserer Seite“ steht am Ende.", ["parallelismus"]],
+      ["Ich habe gekämpft für euch, gelitten für euch, gebetet für euch.", "„für euch“ steht am Ende jedes Satzteils.", ["parallelismus", "akkumulation", "ellipse"]],
+      ["Wir wollten Ruhe, wir brauchten Ruhe, endlich hatten wir Ruhe.", "„Ruhe“ steht am Ende.", ["parallelismus", "anapher"]],
+      ["In der Früh regnet es, zu Mittag regnet es, am Abend regnet es.", "„regnet es“ steht am Ende.", ["parallelismus", "inversion", "parataxe"]]
+    ] },
+  { id: "repetitio", name: "Repetitio (Gemination)", akk: "eine Repetitio (Gemination)", kat: "satz", stufe: 1,
+    def: "Wiederholung desselben Wortes, oft unmittelbar hintereinander (Verdoppelung).",
+    nahe: ["anapher", "epipher", "klimax"],
+    bsp: [
+      ["Alle, alle Schülerinnen und Schüler sehen das so!", "„alle“ wird unmittelbar verdoppelt.", []],
+      ["Ach! Ach! Wo bist du?", "„Ach“ wird unmittelbar wiederholt.", ["anapher", "ellipse"]],
+      ["Nein, nein und nochmals nein!", "„nein“ wird mehrfach wiederholt.", ["ellipse"]],
+      ["Lauf, lauf, so schnell du kannst!", "„lauf“ wird unmittelbar verdoppelt.", ["hypotaxe"]],
+      ["Mein Vater, mein Vater, jetzt fasst er mich an!", "„Mein Vater“ wird wiederholt (Goethe, „Erlkönig“).", ["anapher"]],
+      ["Komm, komm doch endlich!", "„komm“ wird unmittelbar wiederholt.", []],
+      ["Warten, warten, immer nur warten!", "„warten“ wird mehrfach wiederholt.", ["ellipse", "epipher"]],
+      ["Hilfe! Hilfe! Ist da jemand?", "„Hilfe“ wird unmittelbar wiederholt.", ["anapher", "ellipse"]]
+    ] },
+  { id: "parallelismus", name: "Parallelismus", akk: "einen Parallelismus", kat: "satz", stufe: 1,
+    def: "Gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen.",
+    nahe: ["chiasmus", "anapher", "antithese", "epipher"],
+    bsp: [
+      ["Der Himmel ist blau, die Wiese ist grün.", "Beide Teile: Subjekt – Verb – Adjektiv.", ["parataxe"]],
+      ["Die Kinder spielen im Garten, die Eltern sitzen auf der Terrasse.", "Beide Teile sind gleich gebaut: Subjekt – Verb – Ort.", ["parataxe"]],
+      ["Mein Bruder liest gern Krimis, meine Schwester hört gern Podcasts.", "Gleicher Satzbau in beiden Hälften.", ["parataxe", "anapher"]],
+      ["Reden ist Silber, Schweigen ist Gold.", "Beide Teile sind gleich gebaut (Sprichwort).", ["metapher", "antithese", "parataxe"]],
+      ["Vertrauen ist gut, Kontrolle ist besser.", "Beide Teile sind gleich gebaut.", ["antithese", "parataxe", "klimax"]],
+      ["So heiß seine Liebe, so kalt ihre Abfuhr.", "Beide Hälften folgen demselben Muster.", ["antithese", "ellipse", "anapher", "metapher", "inversion"]],
+      ["Er kam herein, sie ging hinaus.", "Gleicher Satzbau: Subjekt – Verb – Richtung.", ["antithese", "parataxe"]],
+      ["Am Montag habe ich Mathe, am Dienstag habe ich Englisch.", "Beide Teile: Zeit – Verb – Subjekt – Fach.", ["anapher", "parataxe", "inversion"]]
+    ] },
+  { id: "chiasmus", name: "Chiasmus", akk: "einen Chiasmus", kat: "satz", stufe: 2,
+    def: "Überkreuzstellung: Satzglieder werden im zweiten Teil spiegelverkehrt angeordnet (A-B / B-A).",
+    nahe: ["parallelismus", "antithese", "inversion"],
+    bsp: [
+      ["Ich singe am Morgen, am Abend schweige ich.", "singe – Morgen / Abend – schweige: spiegelverkehrt.", ["antithese", "inversion"]],
+      ["Die Kunst ist lang, und kurz ist unser Leben.", "Kunst – lang / kurz – Leben: Überkreuzstellung (Goethe, „Faust“).", ["antithese", "inversion"]],
+      ["Einer für alle, alle für einen.", "einer – alle / alle – einen: spiegelverkehrt.", ["antithese", "ellipse"]],
+      ["Wir essen, um zu leben, und leben nicht, um zu essen.", "essen – leben / leben – essen.", ["antithese", "hypotaxe"]],
+      ["Groß war der Mut, die Angst war klein.", "groß – Mut / Angst – klein.", ["antithese", "inversion"]],
+      ["Eng ist die Welt, und das Gehirn ist weit.", "eng – Welt / Gehirn – weit (Schiller).", ["antithese", "inversion"]],
+      ["Laut war der Tag, die Nacht war still.", "laut – Tag / Nacht – still.", ["antithese", "inversion"]]
+    ] },
+  { id: "akkumulation", name: "Akkumulation", akk: "eine Akkumulation", kat: "satz", stufe: 2,
+    def: "Aufzählung (Reihung) von Begriffen, die zu einem gemeinsamen Oberbegriff gehören, ohne Steigerung.",
+    nahe: ["klimax", "alliteration", "parallelismus"],
+    bsp: [
+      ["Für Gott, König und Vaterland!", "Drei Begriffe werden zu einem Oberbegriff aneinandergereiht.", ["ellipse"]],
+      ["Sie nannte Haus, Hof und Garten ihr Eigen.", "Reihung von Teilen ihres Besitzes.", ["alliteration"]],
+      ["Äpfel, Birnen, Zwetschken, Marillen – alles lag auf dem Markt.", "Aufzählung zum Oberbegriff „Obst“.", ["ellipse"]],
+      ["Im Klassenzimmer lagen Hefte, Stifte, Jausenboxen und Turnsackerl herum.", "Aufzählung zum Oberbegriff „Schulsachen“.", []],
+      ["Sonne, Strand und Meer: Mehr braucht es nicht im Urlaub.", "Reihung zum Oberbegriff „Urlaub am Meer“.", ["alliteration", "ellipse"]],
+      ["Tische, Bänke, Kästen: Alles musste aus dem Raum.", "Aufzählung zum Oberbegriff „Möbel“.", ["ellipse"]],
+      ["Man konnte es gehen, humpeln oder hinken nennen.", "Reihung von Wörtern für die Fortbewegung.", []],
+      ["Löwen, Giraffen, Zebras und Elefanten zogen an uns vorbei.", "Aufzählung zum Oberbegriff „Steppentiere“.", []]
+    ] },
+  { id: "ellipse", name: "Ellipse", akk: "eine Ellipse", kat: "satz", stufe: 1,
+    def: "Auslassung eines Satzteils oder Wortes, der Satz ist unvollständig.",
+    nahe: ["parenthese", "inversion", "rhetorischefrage"],
+    bsp: [
+      ["Na und?", "Unvollständiger Satz: Das Verb fehlt.", ["rhetorischefrage"]],
+      ["Je früher, desto besser.", "Es fehlt z. B. „Je früher du kommst, desto besser ist es“.", ["parallelismus"]],
+      ["Ende gut, alles gut.", "Das Verb „ist“ fehlt.", ["parallelismus"]],
+      ["Er rannte nach draußen. Blieb stehen. Keuchte.", "Das Subjekt „er“ fehlt in den Folgesätzen.", ["parataxe"]],
+      ["Ich gehe ins Kino, du ins Theater.", "Im zweiten Teil fehlt das Verb „gehst“.", ["parallelismus"]],
+      ["Hände hoch!", "Das Verb fehlt („Nimm die Hände hoch!“).", []],
+      ["Was tun?", "Subjekt und Prädikat fehlen („Was sollen wir tun?“).", ["rhetorischefrage"]],
+      ["Und nun?", "Unvollständiger Satz ohne Verb.", []]
+    ] },
+  { id: "inversion", name: "Inversion", akk: "eine Inversion", kat: "satz", stufe: 2, nurA: true,
+    def: "Umstellung der üblichen Wortstellung, um etwas hervorzuheben.",
+    nahe: ["ellipse", "chiasmus", "parenthese"],
+    bsp: [
+      ["Verraten wurde sie!", "Das Verb steht betont am Anfang statt „Sie wurde verraten“.", []],
+      ["Glänzend sind deine Augen.", "Statt „Deine Augen sind glänzend“.", []],
+      ["Das Essen war Genuss pur!", "Statt „purer Genuss“: das Adjektiv ist nachgestellt.", []],
+      ["Gelacht haben wir den ganzen Abend.", "Statt „Wir haben den ganzen Abend gelacht“.", []],
+      ["Sah ein Knab ein Röslein stehn.", "Das Verb steht am Anfang (Goethe, „Heidenröslein“).", ["ellipse"]],
+      ["Unendlich ist der Weltraum.", "Statt „Der Weltraum ist unendlich“.", []],
+      ["Gewonnen haben wir das Spiel erst in der letzten Minute.", "Statt „Wir haben das Spiel erst in der letzten Minute gewonnen“.", []]
+    ] },
+  { id: "parenthese", name: "Parenthese", akk: "eine Parenthese", kat: "satz", stufe: 2,
+    def: "Einschub in einen Satz, meist zwischen Gedankenstrichen, Kommas oder Klammern.",
+    nahe: ["ellipse", "correctio", "inversion"],
+    bsp: [
+      ["Ich wollte ihr – sie ahnte es nicht – einen Heiratsantrag machen.", "„sie ahnte es nicht“ ist zwischen Gedankenstrichen eingeschoben.", []],
+      ["Mein Bruder – du kennst ihn ja – kommt morgen zu Besuch.", "Eingeschobener Satz zwischen Gedankenstrichen.", []],
+      ["Die Schularbeit (sie dauerte drei Stunden) war sehr schwer.", "Einschub in Klammern.", []],
+      ["Wir fahren – wenn das Wetter mitspielt – am Sonntag an den See.", "Eingeschobener Gedanke zwischen Gedankenstrichen.", ["personifikation", "hypotaxe"]],
+      ["Unser Lehrer, so wird erzählt, war früher Profifußballer.", "„so wird erzählt“ ist eingeschoben.", []],
+      ["Das Konzert – was für ein Erlebnis! – werde ich nie vergessen.", "Ausruf als Einschub zwischen Gedankenstrichen.", ["ellipse", "inversion"]],
+      ["Die Wohnung, ehrlich gesagt, war viel zu teuer.", "„ehrlich gesagt“ ist eingeschoben.", []]
+    ] },
+  { id: "pleonasmus", name: "Pleonasmus", akk: "einen Pleonasmus", kat: "satz", stufe: 2,
+    def: "Überflüssige Doppelung: Ein Merkmal, das im Wort schon enthalten ist, wird noch einmal genannt („doppelt gemoppelt“).",
+    nahe: ["oxymoron", "repetitio", "euphemismus"],
+    bsp: [
+      ["Auf der Weide stand ein weißer Schimmel.", "Ein Schimmel ist immer weiß.", []],
+      ["Draußen fällt nasser Regen.", "Regen ist immer nass.", []],
+      ["Im Mathebuch war ein runder Kreis abgebildet.", "Ein Kreis ist immer rund.", []],
+      ["Am Brunnen saß ein alter Greis.", "Ein Greis ist immer alt.", []],
+      ["Die Polizei fand eine tote Leiche.", "Eine Leiche ist immer tot.", []],
+      ["Er hob die Hand nach oben.", "Heben geht immer nach oben.", []],
+      ["Das ist ein kostenloses Gratisangebot!", "„gratis“ heißt bereits „kostenlos“.", []]
+    ] },
+  { id: "tautologie", name: "Tautologie", akk: "eine Tautologie", kat: "satz", stufe: 2,
+    def: "Derselbe Sachverhalt wird mit gleichbedeutenden Wörtern (gleicher Wortart) doppelt ausgedrückt, oft als Zwillingsformel.",
+    nahe: ["repetitio", "akkumulation", "alliteration"],
+    bsp: [
+      ["Ich stimme dir voll und ganz zu.", "„voll“ und „ganz“ bedeuten dasselbe.", []],
+      ["Das mache ich nie und nimmer!", "„nie“ und „nimmer“ bedeuten dasselbe.", ["alliteration"]],
+      ["Die Küche ist wieder sauber und rein.", "„sauber“ und „rein“ bedeuten dasselbe.", []],
+      ["Die Soldaten standen in Reih und Glied.", "Zwillingsformel aus zwei gleichbedeutenden Wörtern.", []],
+      ["Er stand nackt und bloß im Regen.", "„nackt“ und „bloß“ bedeuten dasselbe.", []],
+      ["Dafür bin ich einzig und allein verantwortlich.", "„einzig“ und „allein“ bedeuten dasselbe.", []],
+      ["Der Himmel war hell und klar.", "„hell“ und „klar“ bedeuten hier dasselbe.", []]
+    ] },
+  { id: "hypotaxe", name: "Hypotaxe", akk: "eine Hypotaxe (Satzgefüge)", kat: "satz", stufe: 3, satzbau: true,
+    def: "Satzgefüge: Nebensätze werden einem Hauptsatz untergeordnet.",
+    nahe: ["parataxe", "parenthese", "ellipse"],
+    bsp: [
+      ["Er singt, weil er fröhlich ist.", "„weil er fröhlich ist“ ist ein untergeordneter Nebensatz.", []],
+      ["Als wir nach Hause kamen, merkten wir, dass jemand eingebrochen hatte.", "Zwei Nebensätze (als …, dass …) hängen am Hauptsatz.", []],
+      ["Wenn du willst, dass ich dir helfe, musst du mir sagen, was du brauchst.", "Mehrere Nebensätze sind ineinander verschachtelt.", []],
+      ["Obwohl es regnete, gingen wir spazieren, weil wir frische Luft brauchten.", "Nebensätze mit „obwohl“ und „weil“.", []],
+      ["Ich glaube, dass er recht hat, auch wenn ich es nicht zugeben möchte.", "Nebensätze mit „dass“ und „wenn“.", []],
+      ["Er, obwohl er das Rennen verloren hat, singt, weil er fröhlich ist.", "Hauptsatz mit zwei untergeordneten Nebensätzen.", ["parenthese"]],
+      ["Der Hund, der gestern im Park gebellt hat, gehört unserem Nachbarn, der in Graz arbeitet.", "Zwei Relativsätze sind untergeordnet.", ["parenthese"]]
+    ] },
+  { id: "parataxe", name: "Parataxe", akk: "eine Parataxe (Satzreihe)", kat: "satz", stufe: 3, satzbau: true,
+    def: "Satzreihe: Hauptsätze werden aneinandergereiht, ohne Nebensätze.",
+    nahe: ["hypotaxe", "parenthese", "ellipse"],
+    bsp: [
+      ["Mooser ist krank; er liegt im Bett.", "Zwei gleichrangige Hauptsätze.", []],
+      ["Es wurde dunkel. Der Wind frischte auf. Wir gingen nach Hause.", "Drei Hauptsätze stehen nebeneinander.", []],
+      ["Ich öffnete die Tür, draußen stand niemand, ich ging wieder hinein.", "Hauptsätze sind aneinandergereiht.", []],
+      ["Der Wecker klingelte. Lisa stand auf und zog sich an. Dann lief sie zum Bus.", "Nur Hauptsätze, kein Nebensatz.", []],
+      ["Es regnete. Wir blieben zu Hause und spielten Karten.", "Zwei Hauptsätze ohne Unterordnung.", []],
+      ["Die Glocke läutete, die Schüler packten ihre Sachen, der Lehrer seufzte.", "Drei Hauptsätze in einer Reihe.", ["parallelismus"]],
+      ["Der Bus kam zu spät, wir verpassten den Zug, der Ausflug fiel ins Wasser.", "Drei Hauptsätze in einer Reihe.", ["metapher"]]
+    ] }
+];
+
+// Paare, die nie gemeinsam in einer Frage vorkommen (Schulbücher grenzen sie unterschiedlich ab)
+const NIE_ZUSAMMEN = [
+  ["metapher", "personifikation"], ["allegorie", "personifikation"], ["allegorie", "symbol"],
+  ["allegorie", "metapher"], ["symbol", "metonymie"], ["symbol", "metapher"],
+  ["litotes", "euphemismus"], ["pleonasmus", "tautologie"]
+];
+
+const PRESETS = {
+  grund: { name: "Grundwissen", hint: "6. Klasse", stufe: 1 },
+  erweitert: { name: "Erweitert", hint: "7. Klasse", stufe: 2 },
+  alle: { name: "Alle", hint: "8. Klasse", stufe: 3 }
+};
+
+if (typeof module !== "undefined") module.exports = { FIGUREN, NIE_ZUSAMMEN, KATEGORIEN, PRESETS };
+
+</script>
+<script>
+// ---------- Fragen-Engine (ohne DOM) ----------
+const Engine = (() => {
+  const STOP = new Set("der die das den dem des ein eine einen einem einer und oder im in am an auf mit von zu zum zur ist war sind wir ich er sie es du ihr mein meine dein deine sein seine nicht so wie als auch nur noch schon".split(" "));
+  const anlaut = w => { w = w.toLowerCase(); if (w.startsWith("sch")) return "sch"; if (/^s[tp]/.test(w)) return w.slice(0, 2); return w[0]; };
+  const woerter = t => t.replace(/\(.*?\)/g, "").split(/[^A-Za-zÄÖÜäöüß]+/).filter(w => w.length > 2 && !STOP.has(w.toLowerCase()));
+  function hatAlliteration(t) { const ws = woerter(t); for (let i = 0; i < ws.length - 1; i++) if (anlaut(ws[i]) === anlaut(ws[i + 1])) return true; return false; }
+  function hatWiederholung(t) { const seen = new Set(); for (const w of woerter(t)) { const k = w.toLowerCase(); if (seen.has(k)) return true; seen.add(k); } return false; }
+
+  let FIG = {}, EX = [], EXBYFIG = {}, NIE = new Set();
+
+  function init(figuren, nieZusammen) {
+    FIG = {}; EX = []; EXBYFIG = {}; NIE = new Set();
+    for (const [a, b] of nieZusammen) { NIE.add(a + "|" + b); NIE.add(b + "|" + a); }
+    for (const f of figuren) {
+      FIG[f.id] = f; EXBYFIG[f.id] = [];
+      f.bsp.forEach(([text, hint, auch], i) => {
+        const tags = new Set([...(auch || []), ...(f.auchImmer || [])]);
+        if (f.id !== "alliteration" && hatAlliteration(text)) tags.add("alliteration");
+        if (f.id !== "repetitio" && hatWiederholung(text)) tags.add("repetitio");
+        tags.delete(f.id);
+        const ex = { id: f.id + "-" + (i + 1), fig: f.id, text, hint, tags };
+        EX.push(ex); EXBYFIG[f.id].push(ex);
+      });
+    }
+  }
+
+  const rnd = n => Math.floor(Math.random() * n);
+  const pick = arr => arr[rnd(arr.length)];
+  const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const nie = (a, b) => NIE.has(a + "|" + b);
+
+  // darf Figur g als falsche Antwort neben der richtigen Figur f stehen?
+  function distraktorFigurOk(f, g, sel) {
+    if (g === f.id || !sel.has(g)) return false;
+    if (nie(f.id, g)) return false;
+    const G = FIG[g];
+    if (f.satzbau) return f.nahe.includes(g);
+    return !G.satzbau;
+  }
+
+  function wähleZwei(kandidaten, nahe) {
+    const naheK = shuffle(kandidaten.filter(k => nahe.includes(k.key)));
+    const rest = shuffle(kandidaten.filter(k => !nahe.includes(k.key)));
+    const out = [];
+    if (naheK.length) out.push(naheK.shift());
+    const pool2 = Math.random() < 0.6 ? [...naheK, ...rest] : [...rest, ...naheK];
+    for (const k of pool2) { if (out.length >= 2) break; if (!out.some(o => o.key === k.key)) out.push(k); }
+    return out.length === 2 ? out : null;
+  }
+
+  function frageA(ex, sel) {
+    const f = FIG[ex.fig];
+    const kand = Object.keys(FIG).filter(g => distraktorFigurOk(f, g, sel) && !ex.tags.has(g)).map(g => ({ key: g }));
+    const zwei = wähleZwei(kand, f.nahe);
+    if (!zwei) return null;
+    const opts = shuffle([{ fig: f.id, richtig: true }, ...zwei.map(z => ({ fig: z.key, richtig: false }))]);
+    return { typ: "A", fig: f.id, exId: ex.id, beispiel: ex.text, hint: ex.hint,
+      optionen: opts.map(o => ({ text: FIG[o.fig].name, fig: o.fig, richtig: o.richtig })),
+      richtig: opts.findIndex(o => o.richtig) };
+  }
+
+  function frageB(ex, sel, used) {
+    const f = FIG[ex.fig];
+    if (f.nurA) return null;
+    const figs = Object.keys(FIG).filter(g => distraktorFigurOk(f, g, sel));
+    const kand = [];
+    for (const g of figs) {
+      const exs = EXBYFIG[g].filter(e => !e.tags.has(f.id));
+      if (!exs.length) continue;
+      const frisch = exs.filter(e => !used.has(e.id));
+      kand.push({ key: g, ex: pick(frisch.length ? frisch : exs) });
+    }
+    const zwei = wähleZwei(kand, f.nahe);
+    if (!zwei) return null;
+    const opts = shuffle([{ ex, richtig: true }, ...zwei.map(z => ({ ex: z.ex, richtig: false }))]);
+    return { typ: "B", fig: f.id, exId: ex.id, frageFigur: f.akk, hint: ex.hint,
+      optionen: opts.map(o => ({ text: o.ex.text, fig: o.ex.fig, richtig: o.richtig })),
+      richtig: opts.findIndex(o => o.richtig) };
+  }
+
+  // used: Set der bereits als Lösung verwendeten Beispiel-IDs (wird verändert)
+  // returns {frage, recycelt}
+  // Lässt sich mit dieser Auswahl zu diesem Beispiel überhaupt eine Frage bilden?
+  function brauchbar(ex, sel) { return !!(frageA(ex, sel) || frageB(ex, sel, new Set())); }
+  function brauchbareBeispiele(selArr) { const sel = new Set(selArr); return EX.filter(e => sel.has(e.fig) && brauchbar(e, sel)); }
+
+  function neueFrage(selArr, used, letzteFigur) {
+    const sel = new Set(selArr);
+    const nutzbar = brauchbareBeispiele(selArr);
+    if (!nutzbar.length) return { frage: null, recycelt: false };
+    let offen = nutzbar.filter(e => !used.has(e.id));
+    let recycelt = false;
+    if (!offen.length) {
+      for (const e of nutzbar) used.delete(e.id);
+      offen = nutzbar.slice();
+      recycelt = true;
+    }
+    // Figur gewichtet nach offenen Beispielen, nicht dieselbe wie zuletzt
+    const proFig = {};
+    for (const e of offen) (proFig[e.fig] = proFig[e.fig] || []).push(e);
+    let figs = Object.keys(proFig);
+    if (figs.length > 1 && letzteFigur) figs = figs.filter(f => f !== letzteFigur);
+    for (let versuch = 0; versuch < 40; versuch++) {
+      const gesamt = figs.reduce((s, f) => s + proFig[f].length, 0);
+      let r = Math.random() * gesamt, figId = figs[0];
+      for (const f of figs) { r -= proFig[f].length; if (r < 0) { figId = f; break; } }
+      const ex = pick(proFig[figId]);
+      const wantB = Math.random() < 0.5;
+      const q = (wantB ? frageB(ex, sel, used) : frageA(ex, sel)) || (wantB ? frageA(ex, sel) : frageB(ex, sel, used));
+      if (q) { used.add(ex.id); return { frage: q, recycelt }; }
+    }
+    return { frage: null, recycelt };
+  }
+
+  function poolGröße(selArr) { return brauchbareBeispiele(selArr).length; }
+  function offenGröße(selArr, used) { return brauchbareBeispiele(selArr).filter(e => !used.has(e.id)).length; }
+  function ohneFragen(selArr) { const ok = new Set(brauchbareBeispiele(selArr).map(e => e.fig)); return selArr.filter(f => !ok.has(f)); }
+
+  return { init, neueFrage, poolGröße, offenGröße, ohneFragen, fig: id => FIG[id], alleBeispiele: () => EX };
+})();
+if (typeof module !== "undefined") module.exports = Engine;
+
+</script>
+<script>
+// ---------- Hintergrundmusik: drei eigene Stücke, live mit Web Audio erzeugt ----------
+const Musik = (() => {
+  const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+  const waveCache = new WeakMap();
+
+  // ---- Klangerzeuger für einen AudioContext (live oder offline) ----
+  function makeSynth(ctx, out, tempoSec) {
+    let cache = waveCache.get(ctx);
+    if (!cache) {
+      const nb = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate), d = nb.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+      const pulse = duty => {
+        const n = 64, re = new Float32Array(n), im = new Float32Array(n);
+        for (let k = 1; k < n; k++) re[k] = (2 / (k * Math.PI)) * Math.sin(k * Math.PI * duty);
+        return ctx.createPeriodicWave(re, im, { disableNormalization: false });
+      };
+      cache = { noise: nb, p25: pulse(0.25), p12: pulse(0.125) };
+      waveCache.set(ctx, cache);
+    }
+    // Pumpen (Sidechain) für Bass und Flächen
+    const pump = ctx.createGain(); pump.connect(out);
+    // Verzerrer
+    const drive = ctx.createWaveShaper(); const curve = new Float32Array(1024);
+    for (let i = 0; i < 1024; i++) { const x = i / 511.5 - 1; curve[i] = Math.tanh(x * 3.2) * 0.8; }
+    drive.curve = curve; drive.oversample = "2x";
+    const driveOut = ctx.createGain(); driveOut.gain.value = 0.55; drive.connect(driveOut).connect(pump);
+    // Echo
+    const delay = ctx.createDelay(1.5), fb = ctx.createGain(), wet = ctx.createGain(), dlp = ctx.createBiquadFilter();
+    delay.delayTime.value = tempoSec * 3; fb.gain.value = 0.32; wet.gain.value = 0.28; dlp.type = "lowpass"; dlp.frequency.value = 3500;
+    delay.connect(dlp).connect(fb).connect(delay); dlp.connect(wet).connect(out);
+
+    function osc(type, f, t) {
+      const o = ctx.createOscillator();
+      if (type === "p25" || type === "p12") o.setPeriodicWave(cache[type]); else o.type = type;
+      o.frequency.setValueAtTime(f, t); return o;
+    }
+    function voice(t, m, dur, o) {
+      const { type = "sawtooth", gain = 0.1, cut = 6000, cutEnd = null, q = 1, att = 0.005, rel = 0.06, voices = 1, detune = 0, dest = out, echo = 0, vib = 0 } = o;
+      const f = ctx.createBiquadFilter(), g = ctx.createGain();
+      f.type = "lowpass"; f.Q.value = q; f.frequency.setValueAtTime(cut, t);
+      if (cutEnd) f.frequency.exponentialRampToValueAtTime(cutEnd, t + Math.max(0.03, dur * 0.8));
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(gain, t + att);
+      g.gain.setValueAtTime(gain, t + Math.max(att, dur - rel));
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur + rel);
+      f.connect(g).connect(dest);
+      if (echo) { const s = ctx.createGain(); s.gain.value = echo; g.connect(s).connect(delay); }
+      for (let v = 0; v < voices; v++) {
+        const os = osc(type, hz(m), t);
+        if (voices > 1) os.detune.value = (v - (voices - 1) / 2) * detune;
+        if (vib) { const l = ctx.createOscillator(), lg = ctx.createGain(); l.frequency.value = 6; lg.gain.value = vib; l.connect(lg).connect(os.detune); l.start(t + 0.12); l.stop(t + dur + rel + 0.05); }
+        os.connect(f); os.start(t); os.stop(t + dur + rel + 0.05);
+      }
+    }
+    function noise(t, dur, gain, filt, freq, q = 1, dest = out) {
+      const s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
+      s.buffer = cache.noise; f.type = filt; f.frequency.value = freq; f.Q.value = q;
+      g.gain.setValueAtTime(gain, t); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      s.connect(f).connect(g).connect(dest); s.start(t, Math.random() * 1.5); s.stop(t + dur + 0.02);
+    }
+    return {
+      voice, noise,
+      chord(t, ms, dur, o) { ms.forEach(m => voice(t, m, dur, o)); },
+      bass(t, m, dur, o = {}) {
+        voice(t, m, dur, Object.assign({ type: "sawtooth", gain: 0.16, cut: 1800, cutEnd: 260, q: 4, voices: 2, detune: 9, dest: pump }, o));
+        voice(t, m - 12, dur, { type: "sine", gain: (o.sub ?? 0.18), cut: 400, dest: pump });
+      },
+      dist(t, m, dur, o = {}) { voice(t, m, dur, Object.assign({ type: "sawtooth", gain: 0.5, cut: 2400, cutEnd: 700, q: 3, voices: 2, detune: 12, dest: drive }, o)); },
+      kick(t, g = 1) {
+        const o = ctx.createOscillator(), a = ctx.createGain();
+        o.frequency.setValueAtTime(190, t); o.frequency.exponentialRampToValueAtTime(44, t + 0.11);
+        a.gain.setValueAtTime(g, t); a.gain.exponentialRampToValueAtTime(0.0001, t + 0.34);
+        o.connect(a).connect(out); o.start(t); o.stop(t + 0.36);
+        noise(t, 0.012, g * 0.5, "highpass", 3000);
+        pump.gain.cancelScheduledValues(t); pump.gain.setValueAtTime(0.3, t); pump.gain.linearRampToValueAtTime(1, t + tempoSec * 2.6);
+      },
+      snare(t, g = 0.5) {
+        noise(t, 0.2, g, "bandpass", 2200, 0.7);
+        noise(t, 0.08, g * 0.6, "highpass", 6000);
+        const o = osc("triangle", 210, t), a = ctx.createGain();
+        o.frequency.exponentialRampToValueAtTime(140, t + 0.08);
+        a.gain.setValueAtTime(g * 0.7, t); a.gain.exponentialRampToValueAtTime(0.0001, t + 0.12);
+        o.connect(a).connect(out); o.start(t); o.stop(t + 0.14);
+      },
+      clap(t, g = 0.4) { [0, 0.012, 0.024].forEach(d => noise(t + d, 0.09, g, "bandpass", 1500, 1.2)); },
+      hat(t, g = 0.1, open = false) { noise(t, open ? 0.22 : 0.035, g, "highpass", 8000); },
+      crash(t, g = 0.22) { noise(t, 1.6, g, "highpass", 4500); },
+      tom(t, m, g = 0.6) {
+        const o = osc("sine", hz(m), t), a = ctx.createGain();
+        o.frequency.exponentialRampToValueAtTime(hz(m) * 0.55, t + 0.25);
+        a.gain.setValueAtTime(g, t); a.gain.exponentialRampToValueAtTime(0.0001, t + 0.38);
+        o.connect(a).connect(out); o.start(t); o.stop(t + 0.4);
+        noise(t, 0.05, g * 0.3, "lowpass", 1200);
+      },
+      riser(t, dur, g = 0.12) {
+        const s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), a = ctx.createGain();
+        s.buffer = cache.noise; s.loop = true; f.type = "bandpass"; f.Q.value = 3;
+        f.frequency.setValueAtTime(400, t); f.frequency.exponentialRampToValueAtTime(9000, t + dur);
+        a.gain.setValueAtTime(0.0001, t); a.gain.exponentialRampToValueAtTime(g, t + dur * 0.95); a.gain.exponentialRampToValueAtTime(0.0001, t + dur + 0.05);
+        s.connect(f).connect(a).connect(out); s.start(t); s.stop(t + dur + 0.1);
+      },
+      hit(t, ms, g = 0.09) { // Orchesterschlag
+        ms.forEach(m => voice(t, m, 0.32, { type: "sawtooth", gain: g, cut: 5000, cutEnd: 900, voices: 3, detune: 16, rel: 0.25, echo: 0.3 }));
+        noise(t, 0.25, g * 2.2, "lowpass", 2500);
+        voice(t, ms[0] - 24, 0.4, { type: "sine", gain: g * 3, cut: 300 });
+      }
+    };
+  }
+  // Dauer einer Note in einer Zeile: bis zur nächsten Note (max. 4 Sechzehntel)
+  const len = (row, p) => { let k = 1; while (p + k < row.length && !row[p + k] && k < 4) k++; return k; };
+
+  // ---- Die drei Stücke (s = Sechzehntel, Schleife über 8 Takte = 128 Schritte) ----
+  const TRACKS = {
+    hotseat: {
+      name: "Hot Seat", stil: "Quizshow-Spannung · 132 BPM", bpm: 132, level: 0.7,
+      play(s, t, S, d) {
+        const step = s % 128, bar = Math.floor(step / 16), p = step % 16;
+        const ci = [0, 0, 1, 1, 2, 2, 3, 3][bar];
+        const root = [36, 32, 29, 31][ci];
+        const ch = [[60, 63, 67], [60, 63, 68], [60, 65, 68], [59, 62, 67]][ci];
+        const hoch = bar >= 4 ? 12 : 0;
+        // treibender Sechzehntel-Bass
+        S.bass(t, root + (p % 4 === 3 ? 12 : 0), d * 0.9, { gain: p % 4 === 0 ? 0.17 : 0.12 });
+        // synkopierte Bläser-Stöße
+        if ([0, 3, 6, 10, 12].includes(p)) S.chord(t, ch.map(m => m + hoch), d * (p === 12 ? 3 : 1.6), { type: "sawtooth", gain: 0.05, cut: 4200, cutEnd: 1200, voices: 3, detune: 14, att: 0.004, echo: p === 12 ? 0.25 : 0 });
+        // hoher Haltetton (Spannung)
+        if (step % 64 === 0) S.voice(t, 79, d * 63, { type: "sawtooth", gain: 0.022, cut: 2600, voices: 3, detune: 10, att: 1.2, rel: 0.4, vib: 6 });
+        // Schlagzeug
+        if (p % 4 === 0) S.kick(t);
+        if (p === 4 || p === 12) { S.snare(t, 0.4); S.clap(t, 0.25); }
+        S.hat(t, p % 4 === 2 ? 0.11 : 0.05, p % 4 === 2);
+        if ((bar === 1 || bar === 3 || bar === 5) && p >= 12) S.tom(t, [50, 47, 45, 43][p - 12], 0.5);
+        if (bar === 7 && p >= 8) S.snare(t, 0.12 + (p - 8) * 0.04);
+        if (bar === 7 && p === 0) S.riser(t, d * 16, 0.14);
+        if (step === 0) { S.crash(t); S.hit(t, ch.map(m => m - 12)); }
+        if (step === 64) S.hit(t, [ch[0], ch[1], ch[2] + 12]);
+      }
+    },
+    turbo: {
+      name: "Turbo Arcade", stil: "8-Bit-Spielhalle · 160 BPM", bpm: 160, level: 1.1,
+      melodie: [
+        [69, 0, 72, 0, 76, 0, 72, 76, 81, 0, 79, 0, 76, 0, 72, 0],
+        [77, 0, 76, 0, 72, 0, 69, 72, 77, 0, 81, 0, 84, 0, 81, 0],
+        [79, 0, 76, 0, 72, 0, 76, 79, 84, 0, 83, 0, 79, 0, 76, 0],
+        [74, 0, 79, 0, 83, 0, 86, 0, 83, 81, 79, 0, 74, 0, 71, 0],
+        [81, 0, 81, 84, 0, 81, 79, 0, 76, 0, 79, 0, 81, 0, 76, 0],
+        [77, 0, 81, 0, 84, 0, 89, 0, 88, 0, 84, 0, 81, 0, 77, 0],
+        [79, 0, 83, 0, 86, 0, 83, 0, 91, 0, 89, 0, 86, 0, 83, 0],
+        [80, 0, 83, 0, 88, 0, 83, 0, 80, 83, 86, 88, 92, 0, 0, 0]
+      ],
+      play(s, t, S, d) {
+        const step = s % 128, bar = Math.floor(step / 16), p = step % 16;
+        const root = [45, 41, 48, 43, 45, 41, 43, 40][bar];
+        const ch = [[69, 72, 76], [65, 69, 72], [67, 72, 76], [67, 71, 74], [69, 72, 76], [65, 69, 72], [67, 71, 74], [68, 71, 76]][bar];
+        // Pulse-Bass in Oktaven
+        S.voice(t, root - 12 + (p % 2 ? 12 : 0), d * 0.8, { type: "p25", gain: 0.085, cut: 3000 });
+        // Melodie mit Echo
+        const row = this.melodie[bar], n = row[p];
+        if (n) S.voice(t, n, d * len(row, p) * 0.92, { type: "p12", gain: 0.06, cut: 7000, echo: 0.35, vib: bar >= 4 ? 12 : 0 });
+        // schnelles Arpeggio ab Takt 5
+        if (bar >= 4) S.voice(t, ch[p % 3] + 12, d * 0.5, { type: "triangle", gain: 0.035, cut: 8000 });
+        // Chip-Schlagzeug
+        if (p % 4 === 0) S.kick(t, 0.75);
+        if (p === 4 || p === 12) S.noise(t, 0.12, 0.32, "highpass", 1800);
+        if (p % 2 === 1) S.hat(t, 0.05);
+        if (bar === 7 && p >= 12) S.noise(t, 0.08, 0.25, "highpass", 1500);
+        if (step === 0) S.crash(t, 0.16);
+      }
+    },
+    boss: {
+      name: "Final Boss", stil: "Arcade-Endgegner · 150 BPM", bpm: 150, level: 0.65,
+      riff: [
+        [40, 40, 0, 40, 40, 0, 41, 0, 40, 40, 0, 40, 43, 0, 41, 0],
+        [40, 40, 0, 40, 40, 0, 41, 0, 40, 40, 0, 40, 43, 0, 41, 0],
+        [40, 40, 0, 40, 40, 0, 41, 0, 40, 40, 0, 40, 43, 0, 41, 0],
+        [40, 40, 0, 40, 40, 0, 41, 0, 47, 0, 46, 0, 45, 0, 43, 0],
+        [36, 36, 0, 36, 36, 0, 38, 0, 36, 36, 0, 36, 40, 0, 38, 0],
+        [36, 36, 0, 36, 36, 0, 38, 0, 36, 36, 0, 36, 40, 0, 38, 0],
+        [38, 38, 0, 38, 38, 0, 40, 0, 38, 38, 0, 38, 41, 0, 40, 0],
+        [40, 0, 40, 0, 41, 0, 41, 0, 43, 0, 43, 0, 46, 46, 47, 47]
+      ],
+      melodie: [
+        null, null, null, null,
+        [76, 0, 0, 77, 0, 0, 76, 0, 74, 0, 72, 0, 71, 0, 0, 0],
+        [72, 0, 0, 74, 0, 0, 76, 0, 79, 0, 0, 0, 77, 0, 76, 0],
+        [74, 0, 0, 76, 0, 0, 77, 0, 81, 0, 0, 0, 79, 0, 77, 0],
+        [76, 0, 77, 0, 79, 0, 80, 0, 83, 0, 84, 0, 88, 0, 0, 0]
+      ],
+      play(s, t, S, d) {
+        const step = s % 128, bar = Math.floor(step / 16), p = step % 16;
+        const n = this.riff[bar][p];
+        // verzerrter Bass-Riff
+        if (n) S.dist(t, n, d * (this.riff[bar][p + 1] ? 0.7 : 1.4), { gain: 0.42 });
+        if (n) S.voice(t, n - 12, d * 0.9, { type: "sine", gain: 0.12, cut: 300 });
+        // Power-Akkord-Stöße
+        const r = [64, 64, 64, 64, 60, 60, 62, 64][bar];
+        if (p === 0 || p === 6 || p === 10) S.chord(t, [r, r + 7, r + 12], d * 1.5, { type: "sawtooth", gain: 0.035, cut: 3500, cutEnd: 1500, voices: 2, detune: 18, echo: 0.2 });
+        // Melodie ab Takt 5
+        const row = this.melodie[bar];
+        if (row && row[p]) S.voice(t, row[p], d * len(row, p) * 0.95, { type: "sawtooth", gain: 0.05, cut: 4500, voices: 3, detune: 12, echo: 0.3, vib: 14 });
+        // Schlagzeug
+        if ([0, 2, 6, 8, 10, 14].includes(p)) S.kick(t, 0.9);
+        if (p === 4 || p === 12) S.snare(t, 0.5);
+        if (p % 2 === 0) S.hat(t, p % 4 === 0 ? 0.08 : 0.05);
+        if (bar === 7 && p >= 12) S.tom(t, [52, 48, 45, 41][p - 12], 0.6);
+        if (step === 0 || step === 64) S.crash(t, 0.2);
+      }
+    }
+  };
+
+  // ---- Live-Wiedergabe ----
+  let ctx = null, master = null, bus = null, S = null, iv = null, track = null;
+  let step = 0, nextTime = 0, tempo = 1, vol = 0.6;
+  function ensure() {
+    if (!ctx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return false;
+      ctx = new AC();
+      master = ctx.createGain(); master.gain.value = vol * 0.6;
+      const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 4;
+      master.connect(comp).connect(ctx.destination);
+    }
+    if (ctx.state === "suspended") ctx.resume();
+    return true;
+  }
+  const sechzehntel = () => 60 / (track.bpm * tempo) / 4;
+  function schedule() {
+    if (!track) return;
+    const d = sechzehntel();
+    while (nextTime < ctx.currentTime + 0.12) {
+      try { track.play(step, nextTime, S, d); } catch (e) {}
+      nextTime += d; step++;
+    }
+  }
+  function start(id, tempoFaktor = 1) {
+    stop(0.05);
+    if (!TRACKS[id] || !ensure()) return;
+    track = TRACKS[id]; tempo = tempoFaktor; step = 0;
+    bus = ctx.createGain(); bus.connect(master);
+    bus.gain.setValueAtTime(0.0001, ctx.currentTime);
+    bus.gain.exponentialRampToValueAtTime(track.level, ctx.currentTime + 0.25);
+    S = makeSynth(ctx, bus, sechzehntel());
+    nextTime = ctx.currentTime + 0.06;
+    schedule();
+    iv = setInterval(schedule, 25);
+  }
+  function stop(fade = 0.5) {
+    if (iv) clearInterval(iv); iv = null; track = null;
+    if (bus && ctx) {
+      const b = bus, now = ctx.currentTime;
+      try { b.gain.cancelScheduledValues(now); b.gain.setValueAtTime(Math.max(b.gain.value, 0.0001), now); b.gain.exponentialRampToValueAtTime(0.0001, now + fade); } catch (e) {}
+      setTimeout(() => { try { b.disconnect(); } catch (e) {} }, fade * 1000 + 800);
+    }
+    bus = null;
+  }
+  function setVol(v) { vol = v; if (master) master.gain.value = v * 0.6; }
+  const läuft = () => !!track;
+
+  // ---- Offline-Rendern (für Tests) ----
+  async function render(id, sekunden = 12, sr = 44100) {
+    const tr = TRACKS[id], OC = window.OfflineAudioContext;
+    const oc = new OC(1, sr * sekunden, sr);
+    const m = oc.createGain(); m.gain.value = 0.6 * 0.6 * tr.level;
+    const comp = oc.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 4;
+    m.connect(comp).connect(oc.destination);
+    const d = 60 / tr.bpm / 4, Sx = makeSynth(oc, m, d);
+    for (let s = 0, t = 0.05; t < sekunden - 0.5; s++, t += d) tr.play(s, t, Sx, d);
+    return oc.startRendering();
+  }
+
+  // ---- Soundeffekte beim Auflösen ----
+  function spieleSfx(c, out, t, art) {
+    const tone = (f, start, dur, type, g, f2) => {
+      const o = c.createOscillator(), a = c.createGain(); o.type = type; o.frequency.setValueAtTime(f, start);
+      if (f2) o.frequency.exponentialRampToValueAtTime(f2, start + dur);
+      a.gain.setValueAtTime(0.0001, start); a.gain.exponentialRampToValueAtTime(g, start + 0.005); a.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+      o.connect(a).connect(out); o.start(start); o.stop(start + dur + 0.02);
+    };
+    const rausch = (start, dur, g, typ, f, q = 1) => {
+      const len = Math.ceil(c.sampleRate * dur), b = c.createBuffer(1, len, c.sampleRate), d = b.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      const s = c.createBufferSource(), fl = c.createBiquadFilter(), a = c.createGain();
+      s.buffer = b; fl.type = typ; fl.frequency.value = f; fl.Q.value = q;
+      a.gain.setValueAtTime(g, start); a.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+      s.connect(fl).connect(a).connect(out); s.start(start); s.stop(start + dur);
+    };
+    const glocke = (f, start, g) => [[1, 1], [2.76, 0.5], [5.4, 0.25], [8.93, 0.12]].forEach(([r, v]) => tone(f * r, start, 1.4 / Math.sqrt(r), "sine", g * v));
+    if (art === "kassa") {           // Klassische Registrierkasse: Rattern der Tasten, heller „Tsching“-Glockenschlag, Lade springt auf, Münzen
+      [0, 0.035, 0.07].forEach((d, i) => { rausch(t + d, 0.025, 0.55, "bandpass", 2400 + i * 500, 8); tone(900 + i * 150, t + d, 0.02, "square", 0.08); });
+      const fm = (f, start, g, dauer) => {  // metallische FM-Glocke
+        const car = c.createOscillator(), mod = c.createOscillator(), mg = c.createGain(), a = c.createGain();
+        car.frequency.value = f; mod.frequency.value = f * 3.5;
+        mg.gain.setValueAtTime(f * 2.2, start); mg.gain.exponentialRampToValueAtTime(f * 0.05, start + dauer);
+        a.gain.setValueAtTime(0.0001, start); a.gain.exponentialRampToValueAtTime(g, start + 0.004); a.gain.exponentialRampToValueAtTime(0.0001, start + dauer);
+        mod.connect(mg).connect(car.frequency); car.connect(a).connect(out);
+        mod.start(start); car.start(start); mod.stop(start + dauer); car.stop(start + dauer);
+      };
+      fm(2637, t + 0.11, 0.32, 1.5); fm(2650, t + 0.11, 0.12, 1.3); fm(1319, t + 0.11, 0.14, 1.1);
+      tone(110, t + 0.16, 0.18, "sine", 0.55, 60); rausch(t + 0.16, 0.22, 0.35, "lowpass", 700);   // Lade
+      [0.24, 0.29, 0.33, 0.4, 0.46].forEach((d, i) => tone(4200 + ((i * 937) % 1800), t + d, 0.09, "sine", 0.08));  // Münzen
+    } else if (art === "gleich") {   // Dramatisches „Dam-Dam“
+      [0, 0.34].forEach((d, i) => {
+        [48, 51, 55].forEach(m => [-8, 8].forEach(det => { const o = c.createOscillator(), f = c.createBiquadFilter(), a = c.createGain(); o.type = "sawtooth"; o.frequency.value = hz(m + (i ? -1 : 0)); o.detune.value = det; f.type = "lowpass"; f.frequency.setValueAtTime(2200, t + d); f.frequency.exponentialRampToValueAtTime(400, t + d + 0.4); a.gain.setValueAtTime(0.06, t + d); a.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.45); o.connect(f).connect(a).connect(out); o.start(t + d); o.stop(t + d + 0.5); }));
+        tone(hz(36 - i), t + d, 0.5, "sine", 0.5, hz(30)); rausch(t + d, 0.3, 0.25, "lowpass", 1500);
+      });
+    } else if (art === "raus") {     // Arcade-„Game over“-Pfeifen nach unten
+      // tieferes 8-Bit-Pfeifen in Stufen nach unten, dann ein dumpfer Aufprall
+      const o = c.createOscillator(), o2 = c.createOscillator(), a = c.createGain(), f = c.createBiquadFilter();
+      o.type = "square"; o2.type = "triangle"; f.type = "lowpass"; f.frequency.value = 1800;
+      [392, 330, 262, 220, 175, 131, 98, 73].forEach((hz2, i) => { o.frequency.setValueAtTime(hz2, t + i * 0.09); o2.frequency.setValueAtTime(hz2 / 2, t + i * 0.09); });
+      o.frequency.exponentialRampToValueAtTime(41, t + 0.95); o2.frequency.exponentialRampToValueAtTime(30, t + 0.95);
+      a.gain.setValueAtTime(0.0001, t); a.gain.exponentialRampToValueAtTime(0.2, t + 0.01); a.gain.setValueAtTime(0.2, t + 0.7); a.gain.exponentialRampToValueAtTime(0.0001, t + 1.0);
+      o.connect(f); o2.connect(f); f.connect(a).connect(out); o.start(t); o2.start(t); o.stop(t + 1.02); o2.stop(t + 1.02);
+      tone(70, t + 0.9, 0.35, "sine", 0.6, 35); rausch(t + 0.9, 0.3, 0.4, "lowpass", 400);
+    } else if (art === "fanfare") {  // 8-Bit-Siegesfanfare
+      [[72, 0, 0.12], [76, 0.13, 0.12], [79, 0.26, 0.12], [84, 0.39, 0.3], [79, 0.72, 0.12], [84, 0.85, 0.9]].forEach(([n, d, l]) => { tone(hz(n), t + d, l + 0.08, "square", 0.24); tone(hz(n - 12), t + d, l + 0.08, "triangle", 0.34); });
+      [0.39, 0.85].forEach(d => rausch(t + d, 0.8, 0.2, "highpass", 5000));
+    }
+  }
+  let sfxOut = null;
+  function sfx(art) {
+    if (!ensure()) return;
+    if (!sfxOut) { sfxOut = ctx.createGain(); sfxOut.gain.value = 0.55; sfxOut.connect(ctx.destination); }
+    spieleSfx(ctx, sfxOut, ctx.currentTime + 0.02, art);
+  }
+  async function renderSfx(art, sr = 44100) {
+    const oc = new OfflineAudioContext(1, sr * 2.2, sr), g = oc.createGain(); g.gain.value = 0.55; g.connect(oc.destination);
+    spieleSfx(oc, g, 0.02, art); return oc.startRendering();
+  }
+  return { start, stop, setVol, läuft, render, TRACKS, sfx, renderSfx };
+})();
+
+</script>
+<script>
+// ---------- App ----------
+Engine.init(FIGUREN, NIE_ZUSAMMEN);
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const KEY_STATE = "rhetorik-duell-state-v2", KEY_USED = "rhetorik-duell-used-v1", KEY_PREF = "rhetorik-duell-prefs-v1";
+const store = {
+  get(k) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} }
+};
+
+const BEISPIELNAMEN = ["Lena", "Max", "Anna", "Paul", "Sophie", "David", "Laura", "Elias", "Hannah", "Jakob", "Lea", "Felix", "Emma", "Tobias", "Marie", "Lukas", "Sarah", "Simon", "Valentina", "Noah", "Johanna", "Moritz", "Leonie", "Fabian", "Amelie", "Julian", "Emilia", "Niklas", "Mia", "Florian"];
+
+const prefs = Object.assign({ names: BEISPIELNAMEN.join("\n"), beispiel: true, sel: FIGUREN.filter(f => f.stufe <= 2).map(f => f.id), timer: 20, ton: true, modus: "dreier", musik: "aus", musikAn: true, lautst: 0.6 }, store.get(KEY_PREF) || {});
+if (prefs.musik !== "aus") prefs.musik = "an"; // nur noch: mit oder ohne Hintergrundmusik
+const MUSIK_FOLGE = Object.keys(Musik.TRACKS); // Stücke wechseln nach jeder Frage
+let musikZähler = 0;
+let used = new Set(store.get(KEY_USED) || []);
+let T = store.get(KEY_STATE); // laufendes Turnier
+let view = T ? "bracket" : "setup";
+let duel = null; // aktuelles Duell (nicht persistiert)
+let timerId = null, beeped = false;
+
+const savePrefs = () => store.set(KEY_PREF, prefs);
+const saveT = () => { if (T) store.set(KEY_STATE, T); else store.del(KEY_STATE); };
+const saveUsed = () => store.set(KEY_USED, [...used]);
+
+function parseNames(txt) { return txt.split(/\n|;/).map(s => s.trim()).filter(Boolean); }
+// Spielplan: Personen pro Runde. Jede Runde wird halbiert; ist die Zahl ungerade, bekommt genau eine Person ein Freilos.
+// Modus "dreier": bei ungerader Zahl spielen drei Personen ein Dreier-Duell, nur eine kommt weiter (keine Freilose).
+function spielplan(n, modus) { const ks = []; let k = n; while (k > 1) { ks.push(k); k = modus === "dreier" ? Math.floor(k / 2) : Math.ceil(k / 2); } return ks; }
+function rundenInfo(n, modus) {
+  if (n < 2) return { runden: 0, duelle: 0, freilose: 0, plan: [] };
+  const plan = spielplan(n, modus);
+  return { runden: plan.length, duelle: plan.reduce((s, k) => s + Math.floor(k / 2), 0), freilose: modus === "dreier" ? 0 : plan.filter(k => k % 2).length, dreier: modus === "dreier" ? plan.filter(k => k % 2).length : 0, plan };
+}
+function nameFürK(k, r, letzte) {
+  if (k === 2 || letzte) return "Finale";
+  if (k <= 4) return "Halbfinale";
+  if (k <= 8) return "Viertelfinale";
+  if (k <= 16 && r > 0) return "Achtelfinale";
+  return "Runde " + (r + 1);
+}
+function rundenName(r) { return nameFürK(T.plan[r], r, r === T.plan.length - 1); }
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+// ---------- Turnier ----------
+function eindeutig(names) {
+  const seen = {};
+  return names.map(n => { seen[n] = (seen[n] || 0) + 1; return seen[n] > 1 ? `${n} ${seen[n]}` : n; });
+}
+function neuesTurnier(names) {
+  names = eindeutig(names);
+  T = { modus: prefs.modus, plan: spielplan(names.length, prefs.modus), rounds: [], hatteFreilos: [], sel: prefs.sel.slice(), timer: prefs.timer, fragen: 0, start: Date.now(), letzteFigur: null };
+  auslosen(names);
+  saveT();
+}
+function auslosen(namen) {
+  let pool = shuffle(namen), frei = null, drei = null;
+  if (pool.length % 2 && T.modus === "dreier") {
+    drei = pool.slice(-3); pool = pool.slice(0, -3);
+  } else if (pool.length % 2) {
+    const kand = pool.filter(n => !T.hatteFreilos.includes(n));
+    frei = kand.length ? kand[0] : pool[0];
+    pool = pool.filter(n => n !== frei);
+    T.hatteFreilos.push(frei);
+  }
+  const rd = [];
+  for (let i = 0; i < pool.length; i += 2) rd.push({ a: pool[i], b: pool[i + 1], w: null });
+  if (drei) rd.push({ a: drei[0], b: drei[1], c: drei[2], w: null });
+  if (frei) rd.push({ a: frei, b: null, w: "a", bye: true });
+  T.rounds.push(rd);
+}
+function rundeFertig(r) { return T.rounds[r] && T.rounds[r].every(m => m.w); }
+function kannAuslosen() { const r = T.rounds.length - 1; return rundeFertig(r) && T.rounds.length < T.plan.length; }
+function nächsteRundeAuslosen() {
+  if (!kannAuslosen()) return;
+  auslosen(T.rounds[T.rounds.length - 1].map(winnerName));
+  saveT(); render(); window.scrollTo(0, 0);
+}
+function winnerName(mt) { return mt.w ? mt[mt.w] : null; }
+function setWinner(r, j, side) { T.rounds[r][j].w = side; }
+function resetMatch(r, j) { if (!canReset(r, j)) return; T.rounds[r][j].w = null; saveT(); render(); }
+function canReset(r, j) { const mt = T.rounds[r][j]; return !!mt.w && !mt.bye && r === T.rounds.length - 1 && !champion(); }
+function nextMatch() {
+  const r = T.rounds.length - 1;
+  const j = T.rounds[r].findIndex(m => !m.w);
+  return j >= 0 ? { r, j } : null;
+}
+function gespielteDuelle() { let n = 0; T.rounds.forEach(rd => rd.forEach(mt => { if (mt.w && !mt.bye) n++; })); return n; }
+function alleDuelle() { return T.plan.reduce((s, k) => s + Math.floor(k / 2), 0); }
+function champion() { return T.rounds.length === T.plan.length && rundeFertig(T.rounds.length - 1) ? winnerName(T.rounds[T.rounds.length - 1][0]) : null; }
+
+// ---------- Duell ----------
+function startDuel(r, j) {
+  const mt = T.rounds[r][j];
+  duel = { r, j, nr: 0, gleich: 0, aktiv: mt.c ? ["a", "c", "b"] : ["a", "b"], raus: [] };
+  view = "duel";
+  neueFrageImDuell();
+}
+function neueFrageImDuell() {
+  const { frage, recycelt } = Engine.neueFrage(T.sel, used, T.letzteFigur);
+  if (recycelt) toast("Alle Beispiele wurden schon gestellt. Der Fragenpool beginnt von vorne.");
+  saveUsed();
+  if (!frage) { stopTimer(); duel = null; view = "bracket"; render(); toast("Mit dieser Auswahl lässt sich keine Frage bilden. Bitte unter „Neues Turnier“ mehr Stilfiguren auswählen."); return; }
+  T.letzteFigur = frage.fig; T.fragen++; saveT();
+  duel.q = frage; duel.nr++; duel.picks = { a: null, b: null, c: null }; duel.revealed = false;
+  duel.zeit = bedenkzeit(); duel.t0 = Date.now(); beeped = false;
+  duel.stück = MUSIK_FOLGE[musikZähler++ % MUSIK_FOLGE.length];
+  render();
+  startTimer();
+}
+function ergebnis() {
+  const q = duel.q, right = duel.aktiv.filter(s => duel.picks[s] === q.richtig);
+  if (right.length === 1) return { typ: "sieg", s: right[0] };
+  if (right.length === 0) return { typ: "gleich", alle: false };
+  if (right.length === duel.aktiv.length) return { typ: "gleich", alle: true };
+  return { typ: "raus", raus: duel.aktiv.filter(s => !right.includes(s)), bleiben: right };
+}
+const alleKarten = () => duel.aktiv.every(s => duel.picks[s] !== null);
+function reveal() {
+  if (!duel || !alleKarten()) return;
+  duel.revealed = true; stopTimer(); render();
+  if (prefs.ton) { const e = ergebnis(); Musik.sfx(e.typ === "sieg" ? "kassa" : e.typ === "raus" ? "raus" : "gleich"); }
+}
+function weiter() {
+  if (!duel || !duel.revealed) return;
+  const e = ergebnis();
+  if (e.typ === "raus") { duel.raus.push(...e.raus); duel.aktiv = e.bleiben; }
+  if (e.typ === "gleich") duel.gleich++;
+  if (e.typ === "sieg") {
+    setWinner(duel.r, duel.j, e.s);
+    saveT();
+    const final = duel.r === T.plan.length - 1;
+    duel = null;
+    view = final ? "done" : "bracket";
+    render();
+    if (final && prefs.ton) Musik.sfx("fanfare");
+    window.scrollTo(0, 0);
+  } else {
+    neueFrageImDuell();
+  }
+}
+function setPick(side, i) {
+  if (!duel || !duel.aktiv.includes(side)) return;
+  duel.picks[side] = duel.picks[side] === i && !duel.revealed ? null : i;
+  render();
+}
+
+// ---------- Timer & Ton ----------
+let audioCtx = null;
+function beep() {
+  if (!prefs.ton) return;
+  try {
+    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+    const t = audioCtx.currentTime;
+    [0, 0.18].forEach((d, k) => {
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = "sine"; o.frequency.value = k ? 988 : 784;
+      g.gain.setValueAtTime(0.0001, t + d); g.gain.exponentialRampToValueAtTime(0.25, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.16);
+      o.connect(g).connect(audioCtx.destination); o.start(t + d); o.stop(t + d + 0.18);
+    });
+  } catch (e) {}
+}
+// Nach zwei Gleichständen in einem Duell halbiert sich die Bedenkzeit, ab dem dritten sind es nur noch 5 Sekunden.
+function bedenkzeit() {
+  if (!T.timer) return 0;
+  if (duel.gleich >= 3) return Math.min(T.timer, 5);
+  if (duel.gleich >= 2) return Math.min(T.timer, Math.max(5, Math.round(T.timer / 2)));
+  return T.timer;
+}
+function musikStarten() {
+  if (prefs.musik === "aus" || !prefs.musikAn || !duel || duel.revealed) return;
+  const f = !duel.zeit || duel.zeit >= T.timer ? 1 : duel.zeit > 5 ? 1.12 : 1.25;
+  Musik.setVol(prefs.lautst); Musik.start(duel.stück, f);
+}
+function zeitText(left) { return (duel.zeit < T.timer ? "Schneller! " : "") + Math.ceil(left) + " s Bedenkzeit"; }
+function stopTimer() { if (timerId) clearInterval(timerId); timerId = null; Musik.stop(); }
+function startTimer() {
+  stopTimer();
+  musikStarten();
+  if (!duel.zeit) return;
+  const tick = () => {
+    const bar = $("#timerbar"), lab = $("#timerlab");
+    if (!duel || !bar) return stopTimer();
+    const left = Math.max(0, duel.zeit - (Date.now() - duel.t0) / 1000);
+    bar.style.transform = `scaleX(${left / duel.zeit})`;
+    if (left <= 0) {
+      $("#timer").classList.add("up");
+      if (lab) { lab.textContent = "Karten hoch!"; lab.classList.add("cards-up"); }
+      if (!beeped) { beeped = true; beep(); }
+      stopTimer();
+    } else if (lab) lab.textContent = zeitText(left);
+  };
+  tick();
+  timerId = setInterval(tick, 100);
+}
+
+// ---------- Render ----------
+function updateHeader() {
+  const b = $("#btnMusik");
+  b.hidden = prefs.musik === "aus";
+  b.textContent = prefs.musikAn ? "Musik: an" : "Musik: aus";
+}
+function toggleMusik() {
+  prefs.musikAn = !prefs.musikAn; savePrefs(); updateHeader();
+  if (!prefs.musikAn) Musik.stop();
+  else if (view === "duel" && duel && !duel.revealed && (!duel.zeit || Date.now() - duel.t0 < duel.zeit * 1000)) musikStarten();
+}
+function render() {
+  updateHeader();
+  if (view !== "setup" && !(view === "duel" && duel && !duel.revealed) && Musik.läuft()) Musik.stop();
+  $("#btnNeu").hidden = !T;
+  const st = $("#status");
+  if (view === "setup") st.textContent = "Turnier vorbereiten";
+  else if (T) {
+    st.textContent = view === "done" ? "Turnier beendet" : `${gespielteDuelle()} von ${alleDuelle()} Duellen gespielt · ${T.fragen} ${T.fragen === 1 ? "Frage" : "Fragen"} gestellt`;
+  }
+  if (view === "setup") renderSetup();
+  else if (view === "bracket") renderBracket();
+  else if (view === "duel") renderDuel();
+  else if (view === "done") renderDone();
+}
+
+function renderSetup() {
+  const names = parseNames(prefs.names);
+  const kats = Object.entries(KATEGORIEN).map(([k, label]) => {
+    const figs = FIGUREN.filter(f => f.kat === k);
+    return `<div class="kat"><h3>${esc(label)} <button type="button" class="linkbtn" data-katall="${k}">alle</button><button type="button" class="linkbtn" data-katnone="${k}">keine</button></h3>
+      <div class="chips">${figs.map(f => `<label class="chip"><input type="checkbox" id="fig-${f.id}" data-fig="${f.id}" ${prefs.sel.includes(f.id) ? "checked" : ""}>${esc(f.name)} <span class="cnt">${f.bsp.length}</span></label>`).join("")}</div></div>`;
+  }).join("");
+  const presetBtns = Object.entries(PRESETS).map(([k, p]) => {
+    const ids = FIGUREN.filter(f => f.stufe <= p.stufe).map(f => f.id);
+    const on = ids.length === prefs.sel.length && ids.every(id => prefs.sel.includes(id));
+    return `<button type="button" class="preset" data-preset="${k}" aria-pressed="${on}">${esc(p.name)} · ${ids.length}<small>${esc(p.hint)}</small></button>`;
+  }).join("");
+  const minSel = prefs.sel.length >= 4;
+  $("#main").innerHTML = `
+  <div class="setup-grid">
+    <section class="step">
+      <div class="step-h"><span class="n">1</span><h2>Klasse</h2></div>
+      <div class="panel step">
+        <label for="namen" class="note">Ein Name pro Zeile${prefs.beispiel ? " · <b>Beispielnamen</b>, ersetze sie durch deine Klassenliste" : ""}</label>
+        <textarea id="namen" spellcheck="false">${esc(prefs.names)}</textarea>
+        <div class="rowflex"><button type="button" class="linkbtn" id="leeren">Liste leeren</button></div>
+        <fieldset class="modus"><legend>Bei ungerader Personenzahl</legend>
+          <label><input type="radio" name="modus" id="modus-dreier" value="dreier" ${prefs.modus === "dreier" ? "checked" : ""}> Dreier-Duell <small>keine Freilose</small></label>
+          <label><input type="radio" name="modus" id="modus-freilos" value="freilos" ${prefs.modus === "freilos" ? "checked" : ""}> Freilos <small>eine Person setzt aus</small></label>
+        </fieldset>
+        <div id="calcBox" class="step">${calcHtml(names)}</div>
+      </div>
+    </section>
+    <section class="step">
+      <div class="step-h"><span class="n">2</span><h2>Stilfiguren</h2></div>
+      <div class="panel step">
+        <div class="presets">${presetBtns}</div>
+        ${kats}
+        <div class="pool" id="poolBox">${poolHtml(names)}</div>
+      </div>
+      <div class="step-h"><span class="n">3</span><h2>Ablauf</h2></div>
+      <div class="panel step">
+        <div class="opts">
+          <label for="timer">Bedenkzeit
+            <select id="timer">${[0, 10, 15, 20, 30, 45].map(s => `<option value="${s}" ${prefs.timer === s ? "selected" : ""}>${s ? s + " Sekunden" : "ohne Zeitlimit"}</option>`).join("")}</select></label>
+          <label for="ton"><input type="checkbox" id="ton" ${prefs.ton ? "checked" : ""}> Soundeffekte</label>
+          <button type="button" class="linkbtn" id="sfxProbe">Effekte anhören</button>
+        </div>
+        <p class="note" style="margin:0">Soundeffekte: Signalton bei „Karten hoch!“, Registrierkasse mit Glockenschlag, wenn jemand weiterkommt, ein dramatisches „Dam-Dam“ bei Gleichstand, ein tiefes Arcade-Pfeifen beim Ausscheiden im Dreier-Duell und eine Fanfare beim Turniersieg.</p>
+        <p class="note" style="margin:0">Nach zwei Gleichständen in einem Duell halbiert sich die Bedenkzeit, ab dem dritten Gleichstand sind es nur noch 5 Sekunden.</p>
+        <div class="opts">
+          <fieldset class="modus"><legend>Hintergrundmusik</legend>
+            <label><input type="radio" name="musik" id="musik-aus" value="aus" ${prefs.musik === "aus" ? "checked" : ""}> Ohne Musik</label>
+            <label><input type="radio" name="musik" id="musik-an" value="an" ${prefs.musik === "an" ? "checked" : ""}> Mit Hintergrundmusik <small>3 Stücke im Wechsel</small></label>
+          </fieldset>
+        </div>
+        ${prefs.musik === "an" ? `<div class="opts">
+          <button type="button" class="btn ghost" id="probe">${Musik.läuft() ? "Stopp" : "Probehören"}</button>
+          <label for="lautst">Lautstärke <input type="range" id="lautst" min="0.1" max="1" step="0.05" value="${prefs.lautst}"></label>
+        </div>
+        <p class="note" style="margin:0">Nach jeder Frage kommt das nächste Stück: ${MUSIK_FOLGE.map(k => esc(Musik.TRACKS[k].name)).join(" → ")} → wieder von vorn. Die Musik läuft während der Bedenkzeit, wird bei verkürzter Bedenkzeit schneller und stoppt bei „Karten hoch!“. Probehören spielt alle drei Stücke je 6 Sekunden an.</p>` : ""}
+        <p class="note" style="margin:0">So läuft ein Duell: Beide sehen dieselbe Frage. Nach der Bedenkzeit heben beide ihre Karte A, B oder C. Du gibst die Karten ein (Tasten <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> links, <kbd>4</kbd><kbd>5</kbd><kbd>6</kbd> Mitte beim Dreier-Duell, <kbd>8</kbd><kbd>9</kbd><kbd>0</kbd> rechts) und löst mit <kbd>Enter</kbd> auf. Liegt nur eine Person richtig, kommt sie weiter. Bei Gleichstand folgt sofort eine Entscheidungsfrage.</p>
+        <div class="rowflex"><button type="button" class="btn big" id="los" ${names.length >= 2 && minSel && Engine.poolGröße(prefs.sel) > 0 ? "" : "disabled"}>Auslosen und Turnier starten</button>
+        ${T ? `<button type="button" class="btn ghost" id="zurueck">Zurück zum laufenden Turnier</button>` : ""}</div>
+      </div>
+    </section>
+  </div>`;
+  const ta = $("#namen");
+  ta.addEventListener("input", () => { prefs.names = ta.value; prefs.beispiel = false; savePrefs(); updateSetupCalc(); });
+  $("#leeren").onclick = () => { prefs.names = ""; prefs.beispiel = false; savePrefs(); renderSetup(); $("#namen").focus(); };
+  document.querySelectorAll("[data-fig]").forEach(cb => cb.onchange = () => {
+    const id = cb.dataset.fig;
+    prefs.sel = cb.checked ? [...new Set([...prefs.sel, id])] : prefs.sel.filter(x => x !== id);
+    savePrefs(); keepScroll(renderSetup);
+  });
+  document.querySelectorAll("[data-preset]").forEach(b => b.onclick = () => { prefs.sel = FIGUREN.filter(f => f.stufe <= PRESETS[b.dataset.preset].stufe).map(f => f.id); savePrefs(); keepScroll(renderSetup); });
+  document.querySelectorAll("[data-katall]").forEach(b => b.onclick = () => { prefs.sel = [...new Set([...prefs.sel, ...FIGUREN.filter(f => f.kat === b.dataset.katall).map(f => f.id)])]; savePrefs(); keepScroll(renderSetup); });
+  document.querySelectorAll("[data-katnone]").forEach(b => b.onclick = () => { const out = new Set(FIGUREN.filter(f => f.kat === b.dataset.katnone).map(f => f.id)); prefs.sel = prefs.sel.filter(x => !out.has(x)); savePrefs(); keepScroll(renderSetup); });
+  document.querySelectorAll('input[name="modus"]').forEach(r => r.onchange = () => { prefs.modus = r.value; savePrefs(); updateSetupCalc(); });
+  $("#timer").onchange = e => { prefs.timer = +e.target.value; savePrefs(); };
+  $("#ton").onchange = e => { prefs.ton = e.target.checked; savePrefs(); };
+  $("#sfxProbe").onclick = () => {
+    const folge = [["kassa", "Jemand kommt weiter"], ["gleich", "Gleichstand"], ["raus", "Ausgeschieden im Dreier-Duell"], ["fanfare", "Turniersieg"]];
+    folge.forEach(([art, txt], i) => setTimeout(() => { Musik.sfx(art); toast("Effekt: " + txt); }, i * 1800));
+  };
+  document.querySelectorAll('input[name="musik"]').forEach(r => r.onchange = () => { prefs.musik = r.value; savePrefs(); probeStopp(); keepScroll(renderSetup); updateHeader(); });
+  const pb = $("#probe"); if (pb) pb.onclick = () => { if (Musik.läuft()) { probeStopp(); keepScroll(renderSetup); } else probe(); };
+  const ls = $("#lautst"); if (ls) ls.oninput = e => { prefs.lautst = +e.target.value; Musik.setVol(prefs.lautst); savePrefs(); };
+  bindPoolReset();
+  const zb = $("#zurueck"); if (zb) zb.onclick = () => { view = "bracket"; render(); };
+  $("#los").onclick = () => {
+    const go = () => { neuesTurnier(parseNames(prefs.names)); view = "bracket"; render(); window.scrollTo(0, 0); };
+    if (T) confirmBox("Laufendes Turnier ersetzen?", "Das aktuelle Turnier wird beendet. Bereits gestellte Fragen bleiben gesperrt.", "Ja, neu auslosen", go);
+    else go();
+  };
+}
+let probeT = null;
+function probeStopp() { clearTimeout(probeT); Musik.stop(); }
+function probe(i = 0) {
+  clearTimeout(probeT);
+  if (i >= MUSIK_FOLGE.length) { Musik.stop(); if (view === "setup") keepScroll(renderSetup); return; }
+  Musik.setVol(prefs.lautst); Musik.start(MUSIK_FOLGE[i]);
+  toast("Probehören: " + Musik.TRACKS[MUSIK_FOLGE[i]].name);
+  if (i === 0 && view === "setup") keepScroll(renderSetup);
+  probeT = setTimeout(() => probe(i + 1), 6000);
+}
+function calcHtml(names) {
+  const info = rundenInfo(names.length, prefs.modus);
+  const zeile = (k, r) => {
+    const last = r === info.plan.length - 1;
+    if (prefs.modus === "dreier" && k % 2) { const d = (k - 3) / 2; return `${k} Pers. · ${d ? `${d} ${d === 1 ? "Duell" : "Duelle"} + ` : ""}1 Dreier-Duell`; }
+    const d = Math.floor(k / 2); return `${k} Pers. · ${d} ${d === 1 ? "Duell" : "Duelle"}${k % 2 ? " · 1 Freilos" : ""}`;
+  };
+  return `<div class="calc">
+          <div><b>${names.length}</b><span>Personen</span></div>
+          <div><b>${info.runden}</b><span>Runden</span></div>
+          <div><b>${info.duelle}</b><span>Duelle</span></div>
+        </div>
+        ${names.length >= 2 ? `<div class="plan">${info.plan.map((k, r) => `<div class="plan-r"><b>${esc(nameFürK(k, r, r === info.plan.length - 1))}</b><span>${zeile(k, r)}</span></div>`).join("")}</div>
+        <p class="note" style="margin:0">${prefs.modus === "dreier" ? "Jede Runde wird neu ausgelost. Bei ungerader Zahl treten drei Personen gegeneinander an: Wer falsch liegt, scheidet aus, sobald mindestens eine Person richtig liegt. Es geht weiter, bis nur noch eine Person übrig ist." : "Jede Runde wird neu ausgelost. Bei ungerader Zahl bekommt genau eine Person ein Freilos, und niemand bekommt zweimal eines."}</p>` : `<p class="warn" style="margin:0">Mindestens 2 Namen eingeben.</p>`}`;
+}
+function poolHtml(names) {
+  const info = rundenInfo(names.length, prefs.modus);
+  const pool = Engine.poolGröße(prefs.sel), offen = Engine.offenGröße(prefs.sel, used);
+  const typisch = Math.round(info.duelle * 2.5), hoch = Math.round(info.duelle * 4);
+  const minSel = prefs.sel.length >= 4;
+  const leer = Engine.ohneFragen(prefs.sel);
+  const pct = x => Math.min(100, Math.round(x / Math.max(pool, 1) * 100));
+  return `
+          <div class="rowflex" style="justify-content:space-between"><span><b>${offen}</b> von ${pool} Beispielen frei${used.size ? ` · ${pool - offen} schon gestellt` : ""}</span>
+          ${used.size ? `<button type="button" class="linkbtn" id="poolReset">Fragenpool zurücksetzen</button>` : ""}</div>
+          <div class="meter" title="Grün: freie Beispiele, Strich: typischer Bedarf"><i style="width:${pct(offen)}%"></i>${info.duelle ? `<i class="need" style="width:${pct(typisch)}%"></i>` : ""}</div>
+          <span class="note">Ein Turnier mit ${names.length} Personen braucht meist ${typisch} Fragen${info.duelle ? `, bei vielen Gleichständen bis zu ${hoch}` : ""}. Jedes Beispiel ist nur einmal die richtige Lösung und bleibt danach auch für spätere Turniere gesperrt.</span>
+          ${!minSel ? `<span class="warn">Bitte mindestens 4 Stilfiguren auswählen.</span>` : pool === 0 ? `<span class="warn">Mit dieser Auswahl lässt sich keine Frage bilden. Bitte mehr Stilfiguren auswählen.</span>` : leer.length ? `<span class="warn">Zu ${leer.map(id => Engine.fig(id).name).join(", ")} lassen sich mit dieser Auswahl keine Fragen bilden. Wähle mehr Stilfiguren dazu.</span>` : offen < typisch ? `<span class="warn">Für dieses Turnier sind womöglich zu wenige Beispiele frei. Wähle mehr Stilfiguren oder setze den Fragenpool zurück.</span>` : ""}`;
+}
+function updateSetupCalc() {
+  const names = parseNames(prefs.names);
+  $("#calcBox").innerHTML = calcHtml(names);
+  $("#poolBox").innerHTML = poolHtml(names);
+  bindPoolReset();
+  $("#los").disabled = !(names.length >= 2 && prefs.sel.length >= 4 && Engine.poolGröße(prefs.sel) > 0);
+}
+function bindPoolReset() { const pr = $("#poolReset"); if (pr) pr.onclick = () => { used = new Set(); saveUsed(); keepScroll(renderSetup); toast("Fragenpool zurückgesetzt."); }; }
+function keepScroll(fn) { const y = window.scrollY; fn(); window.scrollTo(0, y); }
+
+function renderBracket() {
+  const R = T.plan.length, nm = nextMatch();
+  const done = gespielteDuelle(), all = alleDuelle();
+  const curRound = T.rounds.length - 1;
+  const nmt = nm ? T.rounds[nm.r][nm.j] : null;
+  const losen = kannAuslosen();
+  const cols = T.plan.map((k, r) => {
+    const rd = T.rounds[r];
+    const spiele = Math.floor(k / 2);
+    const fertig = rd ? rd.filter(m => m.w && !m.bye).length : 0;
+    const head = `<div class="round-h"><span>${esc(rundenName(r))}</span><small>${rd ? `${fertig}/${spiele}` : `${k} Pers.`}</small></div>`;
+    if (!rd) {
+      const dreierHier = T.modus === "dreier" && k % 2;
+      const ph = Array.from({ length: spiele }, (_, x) => `<div class="match planned"><div class="pl tbd">?</div><div class="pl tbd">?</div>${dreierHier && x === spiele - 1 ? `<div class="pl tbd">? (Dreier-Duell)</div>` : ""}</div>`).join("")
+        + (k % 2 && !dreierHier ? `<div class="match bye planned"><div class="pl tbd">?</div><div class="pl tbd">Freilos</div></div>` : "");
+      return `<div class="round ${r === R - 1 ? "final" : ""} later">${head}<div class="round-body">${ph}</div></div>`;
+    }
+    return `<div class="round ${r === R - 1 ? "final" : ""}">${head}<div class="round-body">${rd.map((mt, j) => {
+      const ready = !mt.w && mt.a && mt.b;
+      const isNext = nm && nm.r === r && nm.j === j;
+      const cls = ["match", mt.bye ? "bye" : "", ready ? "ready" : "", isNext ? "next" : ""].join(" ");
+      const row = side => {
+        const n = mt[side];
+        if (mt.bye && side === "b") return `<div class="pl tbd">Freilos</div>`;
+        const c = mt.w ? (mt.w === side ? "win" : "lose") : "";
+        return `<div class="pl ${mt.bye ? "" : c}"><span>${esc(n)}</span></div>`;
+      };
+      const foot = ready ? `<div class="foot"><span>${isNext ? "Als Nächstes" : "Bereit"}</span><span>Duell starten ▸</span></div>`
+        : canReset(r, j) ? `<div class="foot"><span>entschieden</span><button type="button" data-reset="${r},${j}">zurücksetzen</button></div>` : "";
+      const rows = row("a") + (mt.c ? row("c") : "") + row("b");
+      return ready ? `<button type="button" class="${cls}${mt.c ? " three" : ""}" data-start="${r},${j}">${rows}${foot}</button>` : `<div class="${cls}${mt.c ? " three" : ""}">${rows}${foot}</div>`;
+    }).join("")}</div></div>`;
+  }).join("");
+  const action = nmt ? `<button type="button" class="btn big" id="nextDuel">${nmt.c ? `Dreier-Duell: ${esc(nmt.a)}, ${esc(nmt.c)} und ${esc(nmt.b)}` : `Nächstes Duell: ${esc(nmt.a)} gegen ${esc(nmt.b)}`} <kbd>Enter</kbd></button>`
+    : losen ? `<button type="button" class="btn big hot" id="losen">${esc(rundenName(T.rounds.length))} auslosen <kbd>Enter</kbd></button>` : "";
+  $("#main").innerHTML = `
+    <div class="bracket-head">
+      <div><h2>${esc(rundenName(curRound))}</h2><div class="sub">${done} von ${all} Duellen gespielt · ${T.sel.length} Stilfiguren · ${T.fragen} ${T.fragen === 1 ? "Frage" : "Fragen"} gestellt</div><div class="progress"><i style="width:${Math.round(done / all * 100)}%"></i></div></div>
+      ${action}
+    </div>
+    <div class="bracket-scroll"><div class="bracket">${cols}</div></div>`;
+  document.querySelectorAll("[data-start]").forEach(b => b.onclick = () => { const [r, j] = b.dataset.start.split(",").map(Number); startDuel(r, j); });
+  document.querySelectorAll("[data-reset]").forEach(b => b.onclick = e => { e.stopPropagation(); const [r, j] = b.dataset.reset.split(",").map(Number); resetMatch(r, j); });
+  const nb = $("#nextDuel"); if (nb) nb.onclick = () => startDuel(nm.r, nm.j);
+  const lb = $("#losen"); if (lb) lb.onclick = nächsteRundeAuslosen;
+}
+
+function renderDuel() {
+  const mt = T.rounds[duel.r][duel.j], q = duel.q, R = T.plan.length;
+  const L = "ABC", drei = !!mt.c;
+  const alle = drei ? ["a", "c", "b"] : ["a", "b"];
+  const e = duel.revealed ? ergebnis() : null;
+  const namen = arr => arr.map(s => esc(mt[s])).join(arr.length > 2 ? ", " : " und ");
+  const opts = q.optionen.map((o, i) => {
+    const right = duel.revealed && o.richtig;
+    const marks = duel.revealed ? duel.aktiv.filter(s => duel.picks[s] === i).map(s => `<span class="pill ${s}">${esc(mt[s])} ${o.richtig ? "✓" : "✗"}</span>`).join("") : "";
+    const cls = ["opt", right ? "right" : "", duel.revealed && !o.richtig ? "dim" : ""].join(" ");
+    const real = duel.revealed && q.typ === "B" ? `<span class="real">${o.richtig ? "✓ " : ""}${esc(Engine.fig(o.fig).name)}</span>` : "";
+    const text = q.typ === "A" ? `<div class="T name">${esc(o.text)}</div>` : `<div class="T sent">${fmtEx(o.text)}${real}</div>`;
+    return `<div class="${cls}"><div class="L">${L[i]}</div>${text}<div class="marks">${marks}</div></div>`;
+  }).join("");
+  const F = Engine.fig(q.fig);
+  let verdict = "";
+  if (duel.revealed) {
+    let head, cls;
+    if (e.typ === "sieg") { head = `${esc(mt[e.s])} kommt weiter!`; cls = e.s; }
+    else if (e.typ === "raus") { head = `${namen(e.raus)} scheidet aus! Weiter geht es mit ${namen(e.bleiben)}.`; cls = "tie"; }
+    else { head = `${duel.aktiv.length > 2 ? "Alle" : "Beide"} ${e.alle ? "richtig" : "falsch"}: Entscheidungsfrage!`; cls = "tie"; }
+    const why = `<div class="why">Richtig ist <b>${L[q.richtig]} · ${esc(F.name)}</b>. ${esc(F.def)}<br>Hier: ${esc(q.hint)}</div>`;
+    verdict = `<div class="verdict ${cls}"><div class="head">${head}</div>${why}</div>`;
+  }
+  const ask = q.typ === "A" ? "Welche Stilfigur steckt in diesem Beispiel?" : "Welches Beispiel enthält …";
+  const body = q.typ === "A" ? `<div class="ex">${fmtEx(q.beispiel)}</div>` : `<div class="figname">${esc(q.frageFigur)}?</div>`;
+  const KEYS = { a: "<kbd>1</kbd><kbd>2</kbd><kbd>3</kbd>", c: "<kbd>4</kbd><kbd>5</kbd><kbd>6</kbd>", b: "<kbd>8</kbd><kbd>9</kbd><kbd>0</kbd>" };
+  const seat = s => duel.raus.includes(s)
+    ? `<div class="seat ${s} out"><div class="lab"><b>${esc(mt[s])}</b> ist ausgeschieden</div></div>`
+    : `<div class="seat ${s}"><div class="lab">Karte von <b>${esc(mt[s])}</b> <span>${KEYS[s]}</span></div>
+     <div class="abc">${[0, 1, 2].map(i => `<button type="button" data-pick="${s},${i}" aria-pressed="${duel.picks[s] === i}" aria-label="${esc(mt[s])}: Karte ${L[i]}">${L[i]}</button>`).join("")}</div></div>`;
+  const allIn = alleKarten();
+  const actLabel = !duel.revealed ? "Auflösen" : e.typ === "sieg" ? (duel.r === R - 1 ? "Siegerehrung" : "Zum Turnierbaum") : e.typ === "raus" ? "Nächste Frage" : "Entscheidungsfrage";
+  const who = { a: "Links", c: "Mitte", b: "Rechts" };
+  const corner = s => `<div class="corner ${s}${duel.raus.includes(s) ? " out" : ""}"><div class="who">${duel.raus.includes(s) ? "ausgeschieden" : who[s]}</div><div class="nm">${esc(mt[s])}</div></div>`;
+  const ring = drei ? `${corner("a")}<div class="vs">VS</div>${corner("c")}<div class="vs">VS</div>${corner("b")}` : `${corner("a")}<div class="vs">VS</div>${corner("b")}`;
+  const center = `<div class="center-act">
+        <button type="button" class="btn big" id="act" ${!duel.revealed && !allIn ? "disabled" : ""}>${actLabel}</button>
+        <span class="note">${!duel.revealed ? (allIn ? "<kbd>Enter</kbd> löst auf" : (duel.aktiv.length > 2 ? "Alle drei Karten eingeben" : "Beide Karten eingeben")) : "<kbd>Enter</kbd> geht weiter"}</span>
+      </div>`;
+  $("#main").innerHTML = `
+  <section class="duel">
+    <div class="ring${drei ? " three" : ""}">${ring}</div>
+    <div class="meta"><span>${esc(rundenName(duel.r))}${drei ? " · Dreier-Duell" : ""} · Frage ${duel.nr} in diesem Duell${duel.nr > 1 ? " (Entscheidungsfrage)" : ""}</span><span id="timerlab">${duel.zeit ? "" : "ohne Zeitlimit"}</span></div>
+    ${duel.zeit ? `<div class="timer${duel.zeit < T.timer ? " fast" : ""}" id="timer"><i id="timerbar"></i></div>` : ""}
+    <div class="q"><div class="ask"><span>${ask}</span></div>${body}</div>
+    <div class="options">${opts}</div>
+    ${verdict}
+    <div class="desk${drei ? " three" : ""}">
+      ${drei ? seat("a") + seat("c") + seat("b") + center : seat("a") + center + seat("b")}
+    </div>
+    <div class="small-acts">
+      <button type="button" class="linkbtn" id="skip">Frage ersetzen (zählt nicht)</button>
+      <button type="button" class="linkbtn" id="abort">Duell abbrechen</button>
+    </div>
+  </section>`;
+  document.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { const [s, i] = b.dataset.pick.split(","); setPick(s, +i); });
+  $("#act").onclick = () => duel.revealed ? weiter() : reveal();
+  $("#skip").onclick = () => { duel.nr--; neueFrageImDuell(); };
+  $("#abort").onclick = () => { stopTimer(); duel = null; view = "bracket"; render(); };
+  if (!duel.revealed && duel.zeit) {
+    const left = Math.max(0, duel.zeit - (Date.now() - duel.t0) / 1000);
+    $("#timerbar").style.transform = `scaleX(${left / duel.zeit})`;
+    if (left <= 0) { $("#timer").classList.add("up"); $("#timerlab").textContent = "Karten hoch!"; }
+    else $("#timerlab").textContent = zeitText(left);
+  } else if (duel.revealed && duel.zeit) { $("#timerbar").style.transform = "scaleX(0)"; $("#timerlab").textContent = "aufgelöst"; }
+  if (duel.revealed) { try { $(".desk").scrollIntoView({ block: "nearest" }); } catch (e) {} }
+}
+function fmtEx(t) {
+  const m = t.match(/^\((.*?)\)\s*(.*)$/);
+  return m ? `<span class="ctx">${esc(m[1])}</span>${esc(m[2])}` : esc(t);
+}
+
+function renderDone() {
+  const R = T.rounds.length, fin = T.rounds[R - 1][0];
+  const verlierer = m => ["a", "c", "b"].filter(s => m[s] && s !== m.w).map(s => m[s]);
+  const zweiter = verlierer(fin);
+  const semi = R >= 2 ? T.rounds[R - 2].filter(m => !m.bye).flatMap(verlierer) : [];
+  $("#main").innerHTML = `
+  <section class="done">
+    <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M38 18h44v22c0 14-10 26-22 26S38 54 38 40z" fill="var(--gold)"/><path d="M38 26H22c0 16 8 24 18 26M82 26h16c0 16-8 24-18 26" fill="none" stroke="var(--gold)" stroke-width="6" stroke-linecap="round"/><rect x="54" y="64" width="12" height="18" fill="var(--gold)"/><rect x="40" y="82" width="40" height="10" rx="3" fill="var(--gold)"/><rect x="34" y="92" width="52" height="10" rx="3" fill="var(--ink)"/></svg>
+    <div class="eyebrow">Champion von Rhetorik Rumble</div>
+    <div class="champ">${esc(champion())}</div>
+    <div class="runner"><span>Finale gegen <b>${zweiter.map(esc).join(" und ")}</b></span>${semi.length ? `<span>· ${esc(rundenName(R - 2))}: ${semi.map(esc).join(", ")}</span>` : ""}</div>
+    <div class="facts">${alleDuelle()} Duelle · ${T.fragen} Fragen · ${T.sel.length} Stilfiguren</div>
+    <div class="rowflex" style="justify-content:center"><button type="button" class="btn ghost" id="baum">Turnierbaum ansehen</button><button type="button" class="btn" id="neu2">Neues Turnier</button></div>
+  </section>`;
+  $("#baum").onclick = () => { view = "bracket"; render(); };
+  $("#neu2").onclick = () => { T = null; saveT(); view = "setup"; render(); };
+}
+
+// ---------- Overlays ----------
+function closeLayer() { $("#layer").innerHTML = ""; }
+function confirmBox(title, text, okLabel, onOk) {
+  $("#layer").innerHTML = `<div class="overlay" id="ov"><div class="sheet confirm" role="dialog" aria-modal="true" aria-labelledby="cfT"><div class="sheet-h"><h2 id="cfT">${esc(title)}</h2></div><p style="margin:0">${esc(text)}</p><div class="rowflex" style="justify-content:flex-end"><button type="button" class="btn ghost" id="cfNo">Abbrechen</button><button type="button" class="btn" id="cfYes">${esc(okLabel)}</button></div></div></div>`;
+  $("#cfNo").onclick = closeLayer; $("#cfYes").onclick = () => { closeLayer(); onOk(); };
+  $("#ov").onclick = e => { if (e.target.id === "ov") closeLayer(); };
+  $("#cfYes").focus();
+}
+function glossar() {
+  const sel = new Set(T && view !== "setup" ? T.sel : prefs.sel);
+  const blocks = Object.entries(KATEGORIEN).map(([k, label]) => {
+    const figs = FIGUREN.filter(f => f.kat === k && sel.has(f.id));
+    if (!figs.length) return "";
+    return `<div class="gl-kat">${esc(label)}</div><div class="gl">${figs.map(f => `<article><h4>${esc(f.name)}</h4><p>${esc(f.def)}</p><p class="bsp">${fmtEx(f.bsp[0][0])}</p></article>`).join("")}</div>`;
+  }).join("");
+  $("#layer").innerHTML = `<div class="overlay" id="ov"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="glT"><div class="sheet-h"><h2 id="glT">Spickzettel · ${sel.size} Stilfiguren</h2><button type="button" class="btn ghost" id="glX">Schließen</button></div>${blocks}</div></div>`;
+  $("#glX").onclick = closeLayer; $("#ov").onclick = e => { if (e.target.id === "ov") closeLayer(); };
+}
+let toastT = null;
+function toast(msg) {
+  let el = $(".toast"); if (!el) { el = document.createElement("div"); el.className = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
+  el.textContent = msg; clearTimeout(toastT); toastT = setTimeout(() => el.remove(), 4000);
+}
+
+// ---------- Kopfzeile & Tastatur ----------
+$("#btnGlossar").onclick = glossar;
+$("#btnMusik").onclick = toggleMusik;
+$("#btnNeu").onclick = () => { stopTimer(); duel = null; view = "setup"; render(); window.scrollTo(0, 0); };
+$("#btnTheme").onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+};
+$("#btnFull").onclick = () => {
+  try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => toast("Vollbild ist hier nicht verfügbar.")); } catch (e) { toast("Vollbild ist hier nicht verfügbar."); }
+};
+document.addEventListener("keydown", ev => {
+  const tag = (ev.target.tagName || "").toLowerCase();
+  if (tag === "textarea" || tag === "input" || tag === "select") return;
+  if (ev.key === "Escape" && $("#layer").innerHTML) { closeLayer(); return; }
+  if ($("#layer").innerHTML) return;
+  if ((ev.key === "m" || ev.key === "M") && prefs.musik !== "aus") { toggleMusik(); return; }
+  if (view === "duel" && duel) {
+    const map = { "1": ["a", 0], "2": ["a", 1], "3": ["a", 2], "4": ["c", 0], "5": ["c", 1], "6": ["c", 2], "8": ["b", 0], "9": ["b", 1], "0": ["b", 2] };
+    if (map[ev.key]) { ev.preventDefault(); setPick(...map[ev.key]); return; }
+    if (ev.key === "Enter") { ev.preventDefault(); duel.revealed ? weiter() : reveal(); }
+  } else if (view === "bracket" && ev.key === "Enter" && tag !== "button") {
+    const nm = nextMatch(); if (nm) { ev.preventDefault(); startDuel(nm.r, nm.j); } else if (kannAuslosen()) { ev.preventDefault(); nächsteRundeAuslosen(); }
+  }
+});
+
+if (T && !champion()) view = "bracket"; else if (T && champion()) view = "done";
+render();
+if (T && view === "bracket" && gespielteDuelle() > 0) toast("Laufendes Turnier wiederhergestellt.");
+
+</script>
+</body></html>
